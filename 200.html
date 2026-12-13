@@ -8,6 +8,9 @@
 <meta property="og:title" content="Saanjali Kumar — Product &amp; Accessory Designer" />
 <meta property="og:description" content="Leather goods, objects, and illustration. A considered, playful point of view." />
 <meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <style>
 /* ============================ FONTS ============================ */
 @font-face{
@@ -813,6 +816,307 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
 .lb-collage .lc-cell img,.lb-collage .lc-cell video{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:760px){.lb-collage{grid-template-columns:repeat(2,1fr)}}
 
+/* ===== Come Back Club — Behance-Style Full-Bleed Zero-Radius Case Study ===== */
+.card--comeback .card-media,
+.card--comeback.is-hover .card-media,
+.work-grid:not(.gooey-on) .card--comeback:hover .card-media{
+  border-radius:0 !important;
+  aspect-ratio:3281/1875 !important;
+}
+.card--comeback .card-media img,
+.card--comeback.is-hover .card-media img,
+.work-grid .card--comeback:hover .card-media img{
+  transform:scale(1) !important;
+  object-fit:contain !important;
+}
+
+.case.theme-comeback{
+  --cbc-font:"Bricolage Grotesque",var(--sans);
+  --cbc-sans:"Plus Jakarta Sans",var(--sans);
+  background:#0a0914;
+  color:#f6f3fd;
+}
+.case.theme-comeback::before,.case.theme-comeback .case-doodles{display:none}
+.case.theme-comeback *,.case.theme-comeback *::before,.case.theme-comeback *::after{border-radius:0 !important}
+
+/* Pre-Hero Kinetic Color-Inversion Portal Animation (Hero1 <-> Hero2, 100% Pixel-Aligned) */
+.case-prehero{display:none;width:100%;position:relative;z-index:1;background:#0a0914}
+.case.theme-comeback .case-prehero{display:block}
+.cbc-hero-flicker{
+  position:relative;width:100%;aspect-ratio:3281/1875;overflow:hidden;background:#e6daff;line-height:0;
+}
+.cbc-hero-flicker .cbc-hf-base,
+.cbc-hero-flicker .cbc-hf-top{
+  position:absolute;inset:0;width:100% !important;height:100% !important;
+  object-fit:fill !important;display:block;margin:0;padding:0;
+}
+.cbc-hero-flicker .cbc-hf-top{
+  will-change:clip-path;
+  animation:cbcHeroPortal 5.2s cubic-bezier(.65,0,.35,1) infinite;
+}
+@keyframes cbcHeroPortal{
+  0%,12%{clip-path:circle(0% at 31.8% 49%)}
+  44%,58%{clip-path:circle(115% at 31.8% 49%)}
+  90%,100%{clip-path:circle(0% at 31.8% 49%)}
+}
+
+.case.theme-comeback .case-close{
+  color:#fff;background:rgba(10,9,20,.72);border:1px solid rgba(255,255,255,.28);
+}
+.case.theme-comeback .case-close::before{display:none}
+.case.theme-comeback .case-hero{
+  background:#0a0914;padding:clamp(2.4rem,6vh,4.5rem) var(--pad) clamp(1.5rem,3.5vh,2.5rem);
+}
+.case.theme-comeback .case-hero h2{
+  font-family:var(--cbc-font);font-weight:800;letter-spacing:-.035em;color:#ffffff;
+}
+.case.theme-comeback .case-hero .cs-sub{color:#b996ff;font-family:var(--cbc-sans);font-weight:600}
+.case.theme-comeback .case-hero .cs-sub::before{background:#8649ff}
+.case.theme-comeback .case-hero .cs-tags span{
+  color:#f6f3fd;border-color:rgba(255,255,255,.28);background:transparent;
+  font-family:var(--cbc-sans);font-weight:500;
+}
+.case.theme-comeback .case-hero .cs-tags span:hover{background:#8649ff;border-color:#8649ff;color:#fff}
+.case.theme-comeback .case-intro{
+  border-top-color:rgba(255,255,255,.14);padding:clamp(1.8rem,4vh,3rem) 0 clamp(2.2rem,5vh,3.6rem);
+}
+.case.theme-comeback .case-intro p{color:rgba(246,243,253,.74)}
+.case.theme-comeback .case-intro>div:first-child p{
+  font-family:var(--cbc-font);font-weight:600;color:#ffffff;letter-spacing:-.02em;
+}
+.case.theme-comeback .case-intro>div:first-child p::first-letter{color:#8649ff;font-weight:800}
+.case.theme-comeback .case-next{border-top-color:rgba(255,255,255,.16)}
+.case.theme-comeback .case-next .lbl{color:rgba(246,243,253,.6)}
+.case.theme-comeback .case-next button{color:#fff}
+
+/* Behance Full-Bleed Slide Deck — Never crop any image */
+.cbc-deck{
+  margin-inline:calc(-1 * var(--pad));
+  display:flex;flex-direction:column;gap:0;background:#0a0914;
+}
+.cbc-deck img{width:100%;height:auto !important;object-fit:contain !important;display:block}
+
+/* Slide 02 — About Project (50/50 Split) */
+.cbc-s-about{
+  display:grid;grid-template-columns:1fr 1fr;min-height:min(74vh,660px);
+}
+.cbc-s-about-l{
+  background:#0a0914;color:#fff;padding:clamp(2.4rem,5.5vw,5rem);
+  display:flex;flex-direction:column;justify-content:space-between;gap:2.5rem;
+}
+.cbc-s-tag{
+  font-family:var(--cbc-font);font-weight:700;font-size:clamp(1.25rem,2vw,1.65rem);
+  letter-spacing:-.02em;color:#fff;
+}
+.cbc-s-about-body h3{
+  font-family:var(--cbc-font);font-weight:500;font-size:clamp(1.7rem,3.1vw,2.7rem);
+  line-height:1.15;letter-spacing:-.025em;color:#fff;max-width:22ch;
+}
+.cbc-s-about-body p{
+  margin-top:1.4rem;font-family:var(--cbc-sans);font-size:clamp(.95rem,1.2vw,1.08rem);
+  line-height:1.65;color:rgba(255,255,255,.68);max-width:44ch;
+}
+.cbc-s-about-foot{
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:var(--cbc-sans);font-size:12px;letter-spacing:.04em;color:rgba(255,255,255,.5);
+}
+.cbc-s-about-r{
+  background:#3b1696;display:grid;place-items:center;padding:clamp(3rem,6vw,6rem);
+}
+.cbc-s-about-r img.cbc-about-logo{width:min(240px,48%);height:auto !important}
+
+/* Slide 04 — Brand Values (4 Outlined Boxes on White) */
+.cbc-s-values{
+  background:#ffffff;color:#0a0914;
+  padding:clamp(5rem,13vh,9.5rem) var(--pad);
+  display:flex;align-items:center;justify-content:center;
+}
+.cbc-values-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.8rem,1.8vw,1.6rem);
+  width:100%;max-width:1180px;
+}
+.cbc-val-box{
+  border:1.5px solid #0a0914;padding:clamp(1.1rem,2.2vw,1.65rem) 1rem;
+  text-align:center;font-family:var(--cbc-font);font-weight:500;
+  font-size:clamp(1.15rem,1.8vw,1.55rem);letter-spacing:-.02em;color:#0a0914;
+  transition:background .3s var(--ease),color .3s var(--ease);
+}
+.cbc-val-box:hover{background:#8649ff;border-color:#8649ff;color:#fff}
+
+/* Slide 05 — The Idea / Brief (50/50 Split) */
+.cbc-s-brief{
+  display:grid;grid-template-columns:1fr 1fr;min-height:min(72vh,640px);
+}
+.cbc-s-brief-l{
+  background:radial-gradient(85% 85% at 50% 50%,#8649ff 0%,#5428b5 52%,#1f1147 100%);
+  position:relative;display:grid;place-items:center;padding:clamp(3rem,6vw,5rem);overflow:hidden;
+}
+.cbc-s-brief-l::before{
+  content:"";position:absolute;inset:14%;border:1px solid rgba(255,255,255,.22);pointer-events:none;
+}
+.cbc-brief-lockup{
+  display:flex;flex-direction:column;align-items:center;gap:1.2rem;text-align:center;position:relative;z-index:1;
+}
+.cbc-brief-lockup img{width:clamp(84px,10vw,128px);height:auto !important}
+.cbc-brief-mark{
+  font-family:var(--cbc-font);font-weight:800;font-size:clamp(2.2rem,4.2vw,3.6rem);
+  line-height:.94;letter-spacing:-.035em;color:#fff;text-align:center;
+}
+.cbc-brief-mark span{
+  display:block;font-family:var(--cbc-sans);font-size:11px;letter-spacing:.26em;
+  text-transform:uppercase;font-weight:600;margin-top:.8rem;color:rgba(230,218,255,.85);
+}
+.cbc-s-brief-r{
+  background:#0a0914;color:#fff;padding:clamp(2.4rem,5.5vw,5rem);
+  display:flex;flex-direction:column;justify-content:space-between;gap:2.5rem;
+}
+.cbc-brief-quote{
+  font-family:var(--cbc-font);font-weight:500;font-size:clamp(1.65rem,3vw,2.55rem);
+  line-height:1.18;letter-spacing:-.025em;color:#fff;max-width:22ch;
+}
+.cbc-brief-note{
+  font-family:var(--cbc-sans);font-size:13px;line-height:1.6;color:rgba(255,255,255,.56);max-width:38ch;
+}
+
+/* Slide 08 — Logo Design (White Left + Uncropped Blueprint Right) */
+.cbc-s-logo{
+  display:grid;grid-template-columns:1fr 1fr;background:#ffffff;color:#0a0914;align-items:stretch;
+}
+.cbc-s-logo-l{
+  padding:clamp(2.4rem,5.5vw,5rem);display:flex;flex-direction:column;justify-content:space-between;gap:2.5rem;
+}
+.cbc-s-logo-l .cbc-s-tag{color:#0a0914}
+.cbc-logo-lead{
+  font-family:var(--cbc-sans);font-size:clamp(.98rem,1.25vw,1.12rem);line-height:1.65;color:#4a4668;max-width:42ch;margin-top:1rem;
+}
+.cbc-logo-rows{display:flex;flex-direction:column;gap:1.8rem;border-top:1px solid rgba(10,9,20,.12);padding-top:2rem}
+.cbc-logo-row{
+  display:grid;grid-template-columns:130px 1fr;gap:1.5rem;align-items:center;
+}
+.cbc-logo-spec{
+  height:88px;background:#f6f3fd;border:1px solid rgba(97,27,235,.18);
+  display:grid;place-items:center;padding:.75rem;
+}
+.cbc-logo-spec img{width:auto;height:56px !important;max-width:100%}
+.cbc-logo-meta strong{
+  display:block;font-family:var(--cbc-font);font-size:1.05rem;font-weight:700;color:#0a0914;margin-bottom:.25rem;
+}
+.cbc-logo-meta span{
+  display:block;font-family:var(--cbc-sans);font-size:.9rem;line-height:1.5;color:#5a567a;
+}
+.cbc-s-logo-r{background:#22214d;display:grid;place-items:center}
+.cbc-s-logo-r img{width:100%;height:auto !important;object-fit:contain !important;display:block}
+
+/* Slide 10 — Color Plate (Black Header + 5 Square-Cornered Swatches with Black Gutters) */
+.cbc-s-palette{
+  background:#0a0914;color:#fff;padding:clamp(2.6rem,5.5vw,4.8rem) var(--pad) 12px;
+}
+.cbc-pal-top{
+  display:grid;grid-template-columns:220px 1fr;gap:clamp(1.5rem,4vw,4rem);
+  padding-bottom:clamp(2.2rem,5vh,3.8rem);
+}
+.cbc-pal-lead h3{
+  font-family:var(--cbc-font);font-weight:500;font-size:clamp(1.55rem,2.8vw,2.4rem);
+  line-height:1.18;letter-spacing:-.02em;color:#fff;max-width:34ch;
+}
+.cbc-pal-lead p{
+  margin-top:.9rem;font-family:var(--cbc-sans);font-size:clamp(.9rem,1.1vw,1rem);
+  line-height:1.6;color:rgba(255,255,255,.55);max-width:48ch;
+}
+.cbc-pal-grid{
+  margin-inline:calc(-1 * var(--pad));padding:0 12px;
+  display:flex;flex-direction:column;gap:12px;
+}
+.cbc-pal-r1{display:grid;grid-template-columns:1.35fr 1fr;gap:12px}
+.cbc-pal-r2{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cbc-sw{
+  padding:clamp(1.5rem,2.8vw,2.4rem);min-height:280px;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.cbc-pal-r1 .cbc-sw{min-height:330px}
+.cbc-sw--1{background:#8649ff;color:#fff}
+.cbc-sw--2{background:#e6daff;color:#14122e}
+.cbc-sw--3{background:#611beb;color:#fff}
+.cbc-sw--4{background:#22214d;color:#fff}
+.cbc-sw--5{background:#f6f3fd;color:#14122e}
+.cbc-sw-title{font-family:var(--cbc-font);font-weight:600;font-size:clamp(1.15rem,1.6vw,1.4rem);letter-spacing:-.015em}
+.cbc-sw-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem}
+.cbc-sw-idx{font-family:var(--cbc-font);font-weight:600;font-size:clamp(1.8rem,3vw,2.6rem);line-height:1}
+.cbc-sw-specs{font-family:var(--cbc-sans);font-size:11px;line-height:1.55;text-align:right;opacity:.86}
+.cbc-sw-specs span{display:block}
+
+/* Slide 11 — Typography (Modeled on realife/for typography.jpeg with Comeback Club data & bezier construction) */
+.cbc-s-type{
+  background:#ffffff;color:#0a0914;padding:clamp(2.8rem,6vw,5.2rem) var(--pad);
+  display:flex;flex-direction:column;gap:clamp(2.6rem,5.5vh,4.4rem);
+}
+.cbc-type-top{
+  display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(1.8rem,4.5vw,4.5rem);align-items:start;
+}
+.cbc-type-top .cbc-s-tag{color:#0a0914;margin-bottom:1.2rem;display:block;font-size:14px;font-weight:600}
+.cbc-type-headline{
+  font-family:var(--cbc-font);font-weight:500;font-size:clamp(1.85rem,3.3vw,2.85rem);
+  line-height:1.12;letter-spacing:-.03em;color:#0a0914;
+}
+.cbc-type-headline .muted{color:#a39ebb;font-weight:500}
+.cbc-type-right{display:flex;flex-direction:column;gap:1.35rem}
+.cbc-type-desc{
+  font-family:var(--cbc-sans);font-size:clamp(.92rem,1.12vw,1.02rem);line-height:1.68;color:#625e7d;max-width:48ch;
+}
+.cbc-type-scale{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  padding-top:1.1rem;border-top:1px solid rgba(10,9,20,.1);
+}
+.cbc-ts-item .tk{
+  display:block;font-family:var(--cbc-sans);font-size:10px;letter-spacing:.14em;
+  text-transform:uppercase;color:#8649ff;font-weight:700;margin-bottom:.25rem;
+}
+.cbc-ts-item .tv{
+  display:block;font-family:var(--cbc-font);font-size:.95rem;font-weight:700;color:#0a0914;line-height:1.25;
+}
+.cbc-ts-item .ts{
+  display:block;font-family:var(--cbc-sans);font-size:11px;color:#7a7696;margin-top:.15rem;
+}
+.cbc-type-bot{
+  display:grid;grid-template-columns:1.28fr 1fr;gap:clamp(2rem,4vw,4rem);align-items:end;
+}
+.cbc-type-wire{
+  position:relative;width:100%;
+}
+.cbc-type-wire svg{width:100%;height:auto;display:block;overflow:visible}
+.cbc-type-abc{display:flex;flex-direction:column;gap:1.15rem}
+.cbc-abc-giant{
+  font-family:var(--cbc-font);font-weight:500;font-size:clamp(4.8rem,10vw,8.6rem);
+  line-height:.82;letter-spacing:-.045em;color:#0a0914;
+}
+.cbc-abc-giant-rows{
+  font-family:var(--cbc-sans);font-size:clamp(.8rem,1vw,.92rem);line-height:1.72;
+  letter-spacing:.14em;color:#726e8a;
+}
+.cbc-abc-giant-rows strong{display:block;color:#22214d;font-weight:600}
+.cbc-abc-sample{
+  font-family:var(--cbc-font);font-size:clamp(.95rem,1.25vw,1.12rem);font-weight:700;
+  color:#22214d;letter-spacing:-.02em;padding-top:.75rem;border-top:1px solid rgba(10,9,20,.1);
+}
+.cbc-abc-sample em{font-style:normal;color:#8649ff}
+
+/* Full-Bleed Uncropped Visual Rows (0-radius, narrow dark gutters, align-items:start so nothing is ever cropped) */
+.cbc-row{
+  display:grid;gap:10px;background:#0a0914;padding:0 10px 10px;align-items:start;
+}
+.cbc-row--2{grid-template-columns:1fr 1fr}
+.cbc-row--3{grid-template-columns:repeat(3,1fr)}
+.cbc-row--4{grid-template-columns:repeat(4,1fr)}
+.cbc-full{background:#0a0914;padding:0 10px 10px}
+.cbc-full img,.cbc-row img{width:100%;height:auto !important;object-fit:contain !important;display:block}
+
+@media (max-width:860px){
+  .cbc-s-about,.cbc-bento-top,.cbc-bento-bot,.cbc-s-brief,.cbc-s-logo,.cbc-pal-top,.cbc-pal-r1,.cbc-pal-r2,.cbc-type-top,.cbc-type-bot,.cbc-row--2,.cbc-row--3,.cbc-row--4{
+    grid-template-columns:1fr;
+  }
+  .cbc-values-grid{grid-template-columns:1fr 1fr}
+}
+
 .case-hero{padding:clamp(3rem,10vh,7rem) var(--pad) clamp(1.5rem,4vh,3rem)}
 .case-hero .cs-sub{display:inline-flex;align-items:center;gap:.7em;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);margin-bottom:1.2rem}
 .case-hero .cs-sub::before{content:"";width:34px;height:1px;background:var(--ink);display:inline-block}
@@ -935,6 +1239,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
   .col-3 .card,.col-3 .cta-card{flex-basis:100%}
   /* mobile-only hierarchy: flatten columns and order tiles explicitly */
   .work-grid .col{display:contents}
+  .work-grid [data-project="comeback"]{order:0}
   .work-grid [data-project="launch"]{order:1}
   .work-grid [data-project="valentine"]{order:2}
   .work-grid [data-project="meadows"]{order:3}
@@ -950,6 +1255,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
 
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto}
+  .cbc-hero-flicker .cbc-hf-top{animation-duration:5.2s !important;animation-iteration-count:infinite !important}
   .draw{stroke-dashoffset:0}
   .reveal{opacity:1;transform:none}
 }
@@ -1019,6 +1325,13 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
     <div class="work-grid">
       <!-- Column 1 -->
       <div class="col col-1">
+        <a class="card card--comeback reveal" data-project="comeback" data-ratio="169" data-cursor="view">
+          <div class="card-media"><img src="assets/img/Hero1.png" alt="Come Back Club — Physiotherapy &amp; Rehab Brand Identity" loading="lazy"></div>
+          <div class="card-meta">
+            <h3 class="card-title">Come Back Club</h3>
+            <p class="card-tags">Brand Identity · Strategy &amp; Visual System · Healthcare</p>
+          </div>
+        </a>
         <a class="card reveal" data-project="launch" data-ratio="11" data-cursor="view">
           <div class="card-media"><img src="assets/img/launch-hero.jpg" alt="IRTH Debut Leather Capsule, midnight plum leather bags, A/W 24" loading="lazy"></div>
           <div class="card-meta">
@@ -1196,6 +1509,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
   <button class="case-close" id="caseClose" data-cursor aria-label="Close project">
     <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="7" x2="17" y2="17"/><line x1="17" y1="7" x2="7" y2="17"/></svg>
   </button>
+  <div class="case-prehero" id="csPreHero"></div>
   <div class="case-hero">
     <p class="cs-sub" id="csSub"></p>
     <h2 id="csTitle"></h2>
@@ -1510,6 +1824,233 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
 
   /* ---------- Project data ---------- */
   var DATA = {
+    comeback:{ idx:"01 / 11", sub:"Physiotherapy & Rehab · Brand Identity", title:"Come Back Club",
+      theme:"comeback",
+      tags:["Brand Identity","Visual System","Print & OOH","Digital"],
+      preHero:
+        '<div class="cbc-hero-flicker" aria-label="Come Back Club Hero Animation">'+
+          '<img class="cbc-hf-base" src="assets/img/Hero1.png" width="3281" height="1875" alt="Come Back Club">'+
+          '<img class="cbc-hf-top" src="assets/img/Hero2.png" width="3281" height="1875" alt="" aria-hidden="true">'+
+        '</div>',
+      intro:[
+        "Because every patient walks in wanting something back — the sport they love, the travel they missed, or the confidence they lost.",
+        "A modern brand identity for Come Back Club Physiotherapy & Rehab — turning clinical recovery into a personal comeback."
+      ],
+      deck:
+        /* Slide 02 — About Project (50/50 Split with real logo.png) */
+        '<div class="cbc-s-about">'+
+          '<div class="cbc-s-about-l">'+
+            '<span class="cbc-s-tag">About Project</span>'+
+            '<div class="cbc-s-about-body">'+
+              '<h3>Comeback Club is a modern physiotherapy and rehabilitation studio.</h3>'+
+              '<p>It replaces clinical anxiety with human warmth, helping patients reclaim movement, strength, and independence — one comeback at a time.</p>'+
+            '</div>'+
+            '<div class="cbc-s-about-foot">'+
+              '<span>(Physiotherapy &amp; Rehab)</span>'+
+              '<span>(Branding)</span>'+
+            '</div>'+
+          '</div>'+
+          '<div class="cbc-s-about-r">'+
+            '<img class="cbc-about-logo" src="assets/img/comeback-logo-white.png" alt="Come Back Club Logo">'+
+          '</div>'+
+        '</div>'+
+
+        /* Slide 03 — Care & Identity Real-Life Mockup (100% Uncropped) */
+        '<div class="cbc-full" style="padding-top:10px"><img src="assets/img/comeback-real-brand-hands.jpg" alt="Come Back Club Care &amp; Identity"></div>'+
+
+        /* Slide 04 — Brand Values */
+        '<div class="cbc-s-values">'+
+          '<div class="cbc-values-grid">'+
+            '<div class="cbc-val-box">Movement</div>'+
+            '<div class="cbc-val-box">Strength</div>'+
+            '<div class="cbc-val-box">Independence</div>'+
+            '<div class="cbc-val-box">Freedom</div>'+
+          '</div>'+
+        '</div>'+
+
+        /* Slide 05 — The Concept / Brief (with real logo.png) */
+        '<div class="cbc-s-brief">'+
+          '<div class="cbc-s-brief-l">'+
+            '<div class="cbc-brief-lockup">'+
+              '<img src="assets/img/comeback-logo-white.png" alt="Come Back Club Logo">'+
+              '<div class="cbc-brief-mark">comeback<br>club<span>Physio &amp; Rehab</span></div>'+
+            '</div>'+
+          '</div>'+
+          '<div class="cbc-s-brief-r">'+
+            '<span class="cbc-s-tag">The Idea</span>'+
+            '<p class="cbc-brief-quote">\u201CWe need rehabilitation to feel human, uplifting, and empowering — shifting the focus from clinical limitation to personal freedom.\u201D</p>'+
+            '<p class="cbc-brief-note">You walked in with a limitation. You\u2019ll walk out with your freedom — one comeback at a time.</p>'+
+          '</div>'+
+        '</div>'+
+
+        /* Slide 08 — Logo Design & Blueprint (with real logo.png & uncropped blueprint) */
+        '<div class="cbc-s-logo">'+
+          '<div class="cbc-s-logo-l">'+
+            '<div>'+
+              '<span class="cbc-s-tag">Logo Design</span>'+
+              '<p class="cbc-logo-lead">The symbol pairs geometric precision with fluid human motion — a visual metaphor for moving from stiffness and limitation back to wholeness.</p>'+
+            '</div>'+
+            '<div class="cbc-logo-rows">'+
+              '<div class="cbc-logo-row">'+
+                '<div class="cbc-logo-spec">'+
+                  '<img src="assets/img/comeback-logo.png" alt="Come Back Club Logomark">'+
+                '</div>'+
+                '<div class="cbc-logo-meta">'+
+                  '<strong>Logomark</strong>'+
+                  '<span>A semicircle at the base (limitation) resolves into a full circle at the crown (wholeness) along a 40\u00B0 / 30\u00B0 kinetic arc.</span>'+
+                '</div>'+
+              '</div>'+
+              '<div class="cbc-logo-row">'+
+                '<div class="cbc-logo-spec">'+
+                  '<span style="font-family:var(--cbc-font);font-weight:800;font-size:1.15rem;line-height:.95;letter-spacing:-.03em;color:#22214d">comeback<br>club</span>'+
+                '</div>'+
+                '<div class="cbc-logo-meta">'+
+                  '<strong>Logotype</strong>'+
+                  '<span>A bold lowercase wordmark, engineered for warmth and modern legibility.</span>'+
+                '</div>'+
+              '</div>'+
+            '</div>'+
+          '</div>'+
+          '<div class="cbc-s-logo-r">'+
+            '<img src="assets/img/comeback-poster-3.jpg" alt="Logo Construction Blueprint" loading="lazy">'+
+          '</div>'+
+        '</div>'+
+
+        /* Slide 10 — Color Plate */
+        '<div class="cbc-s-palette">'+
+          '<div class="cbc-pal-top">'+
+            '<span class="cbc-s-tag">Color Plate</span>'+
+            '<div class="cbc-pal-lead">'+
+              '<h3>Balancing clinical trust with human warmth, our palette reflects movement, recovery, and quiet confidence</h3>'+
+              '<p>Designed to move beyond cold healthcare aesthetics, bringing energy and natural comfort to the brand system.</p>'+
+            '</div>'+
+          '</div>'+
+          '<div class="cbc-pal-grid">'+
+            '<div class="cbc-pal-r1">'+
+              '<div class="cbc-sw cbc-sw--1">'+
+                '<div class="cbc-sw-title">Electric Violet</div>'+
+                '<div class="cbc-sw-foot">'+
+                  '<span class="cbc-sw-idx">01</span>'+
+                  '<div class="cbc-sw-specs"><span>HEX : #8649FF</span><span>RGB : 134, 73, 255</span><span>CMYK : 47, 71, 0, 0</span></div>'+
+                '</div>'+
+              '</div>'+
+              '<div class="cbc-sw cbc-sw--2">'+
+                '<div class="cbc-sw-title">Lavender Mist</div>'+
+                '<div class="cbc-sw-foot">'+
+                  '<span class="cbc-sw-idx">02</span>'+
+                  '<div class="cbc-sw-specs"><span>HEX : #E6DAFF</span><span>RGB : 230, 218, 255</span><span>CMYK : 10, 15, 0, 0</span></div>'+
+                '</div>'+
+              '</div>'+
+            '</div>'+
+            '<div class="cbc-pal-r2">'+
+              '<div class="cbc-sw cbc-sw--3">'+
+                '<div class="cbc-sw-title">Royal Purple</div>'+
+                '<div class="cbc-sw-foot">'+
+                  '<span class="cbc-sw-idx">03</span>'+
+                  '<div class="cbc-sw-specs"><span>HEX : #611BEB</span><span>RGB : 97, 27, 235</span><span>CMYK : 59, 89, 0, 8</span></div>'+
+                '</div>'+
+              '</div>'+
+              '<div class="cbc-sw cbc-sw--4">'+
+                '<div class="cbc-sw-title">Midnight Indigo</div>'+
+                '<div class="cbc-sw-foot">'+
+                  '<span class="cbc-sw-idx">04</span>'+
+                  '<div class="cbc-sw-specs"><span>HEX : #22214D</span><span>RGB : 34, 33, 77</span><span>CMYK : 56, 57, 0, 70</span></div>'+
+                '</div>'+
+              '</div>'+
+              '<div class="cbc-sw cbc-sw--5">'+
+                '<div class="cbc-sw-title">Pure Lilac White</div>'+
+                '<div class="cbc-sw-foot">'+
+                  '<span class="cbc-sw-idx">05</span>'+
+                  '<div class="cbc-sw-specs"><span>HEX : #F6F3FD</span><span>RGB : 246, 243, 253</span><span>CMYK : 3, 4, 0, 1</span></div>'+
+                '</div>'+
+              '</div>'+
+            '</div>'+
+          '</div>'+
+        '</div>'+
+
+        /* Slide 11 — Typography (Modeled on realife/for typography.jpeg with Comeback Club data & vector bezier construction) */
+        '<div class="cbc-s-type">'+
+          '<div class="cbc-type-top">'+
+            '<div>'+
+              '<span class="cbc-s-tag">Typography</span>'+
+              '<div class="cbc-type-headline">'+
+                'Hello,<br>'+
+                '<span class="muted">i\u2019m Bricolage Grotesque</span><br>'+
+                '<span class="muted">Primary Font</span> On This Brand'+
+              '</div>'+
+            '</div>'+
+            '<div class="cbc-type-right">'+
+              '<p class="cbc-type-desc">We chose Bricolage Grotesque for Comeback Club Physiotherapy &amp; Rehab for its expressive humanist curves, geometric balance, and approachable warmth. Paired with clean clinical sans-serif subheads, it gives headlines like \u201Cone comeback at a time\u201D and \u201Cyour comeback starts upstairs\u201D confident legibility across clinic posters, prescription pads, visiting cards, and outdoor signage.</p>'+
+              '<div class="cbc-type-scale">'+
+                '<div class="cbc-ts-item"><span class="tk">Wordmark &amp; Headlines</span><span class="tv">comeback club\u00AE</span><span class="ts">ExtraBold · -0.035em</span></div>'+
+                '<div class="cbc-ts-item"><span class="tk">Service Subhead</span><span class="tv">PHYSIO &amp; REHAB</span><span class="ts">Uppercase · +0.14em</span></div>'+
+                '<div class="cbc-ts-item"><span class="tk">Clinical Credentials</span><span class="tv">Dr. Shweta Gadling, PT</span><span class="ts">CDNT · CKTP · CIASTM</span></div>'+
+              '</div>'+
+            '</div>'+
+          '</div>'+
+          '<div class="cbc-type-bot">'+
+            '<div class="cbc-type-wire">'+
+              '<img src="assets/img/comeback-wireframe.svg" alt="comeback vector typography construction">'+
+            '</div>'+
+            '<div class="cbc-type-abc">'+
+              '<div class="cbc-abc-giant">AbC</div>'+
+              '<div class="cbc-abc-giant-rows">'+
+                '<strong>ABCDEFGHIJKLMNOPQRSTUVWXYZ</strong>'+
+                'abcdefghijklmnopqrstuvwxyz<br>'+
+                '0123456789 !@#$%^&amp;*()'+
+              '</div>'+
+              '<div class="cbc-abc-sample">\u201CYou walked in with a limitation. You\u2019ll walk out with your <em>freedom</em>.\u201D</div>'+
+            '</div>'+
+          '</div>'+
+        '</div>'+
+
+        /* Real-Life Mockups & Full Uncropped Artworks */
+        /* 1. Visiting Cards (realife/visiting card.jpeg + all 4 uncropped cards) */
+        '<div class="cbc-row cbc-row--2" style="padding-top:10px">'+
+          '<img src="assets/img/comeback-real-visiting-card.jpg" alt="Visiting Cards Mockup 1" loading="lazy">'+
+          '<img src="assets/img/comeback-real-visiting-card-2.jpg" alt="Visiting Cards Mockup 2" loading="lazy">'+
+        '</div>'+
+        '<div class="cbc-row cbc-row--2">'+
+          '<img src="assets/img/comeback-card-front.jpg" alt="Visiting Card Front" loading="lazy">'+
+          '<img src="assets/img/comeback-card-back.jpg" alt="Visiting Card Back" loading="lazy">'+
+        '</div>'+
+        '<div class="cbc-row cbc-row--2">'+
+          '<img src="assets/img/comeback-card-dark.jpg" alt="Brand Card Dark" loading="lazy">'+
+          '<img src="assets/img/comeback-card-light.jpg" alt="Brand Card Light" loading="lazy">'+
+        '</div>'+
+
+        /* 2. Prescription Pad (realife/Prescription.jpeg + full uncropped prescription sheet) */
+        '<div class="cbc-full"><img src="assets/img/comeback-real-prescription.jpg" alt="Prescription Pad Real-Life Mockup" loading="lazy"></div>'+
+        '<div class="cbc-row cbc-row--2">'+
+          '<img src="assets/img/comeback-prescription.jpg" alt="Clinical Prescription Sheet" loading="lazy">'+
+          '<img src="assets/img/comeback-poster-upstairs.jpg" alt="Your Comeback Starts Upstairs Poster" loading="lazy">'+
+        '</div>'+
+
+        /* 3. Wayfinding & Posters (realife/place upstairs posters in this.jpeg, for poster.jpeg, for another poster.jpeg + full uncropped posters) */
+        '<div class="cbc-row cbc-row--3">'+
+          '<img src="assets/img/comeback-real-upstairs.jpg" alt="Upstairs Wayfinding Sign Mockup" loading="lazy">'+
+          '<img src="assets/img/comeback-real-poster-1.jpg" alt="Corridor Poster Mockup" loading="lazy">'+
+          '<img src="assets/img/comeback-real-poster-2.jpg" alt="Illuminated Poster Mockup" loading="lazy">'+
+        '</div>'+
+        '<div class="cbc-row cbc-row--3">'+
+          '<img src="assets/img/comeback-poster-1.jpg" alt="Poster 1" loading="lazy">'+
+          '<img src="assets/img/comeback-poster-2.jpg" alt="Poster 2" loading="lazy">'+
+          '<img src="assets/img/comeback-poster-3.jpg" alt="Poster 3" loading="lazy">'+
+        '</div>'+
+
+        /* 4. Social Media Posts (realife/socila media posts.jpeg + all 4 uncropped 4:5 templates) */
+        '<div class="cbc-full"><img src="assets/img/comeback-real-social.jpg" alt="Social Media Handheld Phone Mockup" loading="lazy"></div>'+
+        '<div class="cbc-row cbc-row--4">'+
+          '<img src="assets/img/comeback-social-workshop.jpg" alt="Knee Pain Workshop Creative" loading="lazy">'+
+          '<img src="assets/img/comeback-social-runners.jpg" alt="Runners Recovery Massage Creative" loading="lazy">'+
+          '<img src="assets/img/comeback-social-doyouknow.jpg" alt="Shweta Says Creative" loading="lazy">'+
+          '<img src="assets/img/comeback-social-testimonial.jpg" alt="Patient Testimonial Creative" loading="lazy">'+
+        '</div>'+
+
+        /* 5. Outdoor Billboard (realife/billboard.jpeg + full uncropped 8:1 billboard.pdf) */
+        '<div class="cbc-full"><img src="assets/img/comeback-billboard.jpg" alt="Bilingual Billboard Artwork" loading="lazy"></div>'+
+        '<div class="cbc-full"><img src="assets/img/comeback-real-billboard.jpg" alt="Building Exterior Billboard Mockup" loading="lazy"></div>'
+    },
     launch:{ idx:"01 / 03", sub:"IRTH · House of Titan · A/W 24", title:"Debut Leather Capsule",
       theme:"launch",
       tags:["Lead Designer","Leather Goods","Capsule Collection","A/W 24"],
@@ -1989,11 +2530,12 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
         ]}
       ] }
   };
-  var ORDER = ["launch","valentine","meadows","cocktail","beyon","tucked","streak","greentan","serve","vanguard"];
+  var ORDER = ["comeback","launch","valentine","meadows","cocktail","beyon","tucked","streak","greentan","serve","vanguard"];
 
   /* ---------- Case study ---------- */
   var caseEl = document.getElementById("case");
-  var csSub=document.getElementById("csSub"),
+  var csPreHero=document.getElementById("csPreHero"),
+      csSub=document.getElementById("csSub"),
       csTitle=document.getElementById("csTitle"), csTags=document.getElementById("csTags"),
       csIntro=document.getElementById("csIntro"), csGallery=document.getElementById("csGallery"),
       csNext=document.getElementById("csNext");
@@ -2007,6 +2549,17 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
   function lbSrc(n){ return 'assets/img/'+n+(/\.(jpg|png|webp|gif)$/i.test(n)?'':'.jpg'); }
   // Intrinsic media dimensions — reserve space to prevent layout shift (CLS)
   var IMGDIMS={
+    "Hero1":[3281,1875],"Hero2":[3281,1875],
+    "comeback-card-front":[2600,1482],"comeback-card-back":[2600,1482],
+    "comeback-card-dark":[2600,1482],"comeback-card-light":[2600,1482],
+    "comeback-poster-1":[1695,2400],"comeback-poster-2":[1695,2400],"comeback-poster-3":[1695,2400],
+    "comeback-poster-upstairs":[1499,2400],"comeback-prescription":[1694,2400],"comeback-billboard":[3800,470],
+    "comeback-social-workshop":[1599,2000],"comeback-social-runners":[1599,2000],
+    "comeback-social-doyouknow":[1599,2000],"comeback-social-testimonial":[1599,2000],
+    "comeback-real-brand-hands":[3200,1800],"comeback-real-visiting-card":[3200,1800],"comeback-real-visiting-card-2":[3200,1800],
+    "comeback-real-prescription":[3200,1800],"comeback-real-upstairs":[2218,3200],
+    "comeback-real-poster-1":[2236,2872],"comeback-real-poster-2":[2224,3200],
+    "comeback-real-social":[3200,1800],"comeback-real-billboard":[3200,1220],
     "valentine-model":[1179,1164],"valentine-life-1":[1179,1159],"valentine-life-2":[1073,1144],
     "valentine-clutch":[724,1106],"valentine-clutch-spec":[408,1106],
     "valentine-sling":[742,1108],"valentine-sling-spec":[418,1108],
@@ -2021,6 +2574,9 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
   function idim(n){var b=String(n).replace(/\.(jpg|png|webp|gif)$/i,'');var d=IMGDIMS[b];return d?' width="'+d[0]+'" height="'+d[1]+'"':'';}
   function vdim(n){var d=VIDDIMS[n];return d?' width="'+d[0]+'" height="'+d[1]+'"':'';}
   function renderLB(b,d){
+    if(b.html){
+      return b.html;
+    }
     if(b.split){
       var splitMedia = b.split.video
         ? (b.split.sound
@@ -2091,13 +2647,17 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
   function openCase(key){
     var d = DATA[key]; if(!d) return;
     currentKey = key;
-    caseEl.classList.remove("theme-serve","theme-launch","theme-streak","theme-tucked","theme-cocktail","theme-valentine","theme-meadows","theme-vanguard","theme-beyon","theme-greentan");
+    caseEl.classList.remove("theme-comeback","theme-serve","theme-launch","theme-streak","theme-tucked","theme-cocktail","theme-valentine","theme-meadows","theme-vanguard","theme-beyon","theme-greentan");
     if(d.theme) caseEl.classList.add("theme-"+d.theme);
+    if(csPreHero) csPreHero.innerHTML = d.preHero || "";
     csSub.textContent = d.sub;
     csTitle.textContent = d.title;
     csTags.innerHTML = d.tags.map(function(t){return "<span>"+t+"</span>";}).join("");
     csIntro.innerHTML = "<div><p>"+d.intro[0]+"</p></div><div><p>"+d.intro[1]+"</p></div>";
-    if(d.collage){
+    if(d.deck){
+      csGallery.className = "cbc-deck";
+      csGallery.innerHTML = d.deck;
+    } else if(d.collage){
       csGallery.className = "meadows-collage";
       csGallery.innerHTML = d.collage.map(function(it){
         if(it.video){ return '<figure class="mc-cell"><video src="assets/video/'+it.video+'.mp4" autoplay muted loop playsinline preload="metadata"></video></figure>'; }
