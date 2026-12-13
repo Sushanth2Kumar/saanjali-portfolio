@@ -889,6 +889,117 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
 .case.theme-comeback .case-next .lbl{color:rgba(246,243,253,.6)}
 .case.theme-comeback .case-next button{color:#fff}
 
+/* Isti'aara — sharp-edged festival identity */
+.card--istiaara .card-media,
+.card--istiaara.is-hover .card-media,
+.work-grid.gooey-on .card--istiaara .card-media,
+.work-grid:not(.gooey-on) .card--istiaara:hover .card-media{border-radius:0;box-shadow:none}
+.card--istiaara .card-media img,
+.card--istiaara.is-hover .card-media img,
+.work-grid .card--istiaara:hover .card-media img{transform:none}
+.card--istiaara .pop-badge{border-radius:0}
+.case.theme-istiaara{background:#181622;color:#fff}
+.case.theme-istiaara *,.case.theme-istiaara *::before,.case.theme-istiaara *::after{border-radius:0 !important}
+.case.theme-istiaara .case-doodles{display:none}
+.case.theme-istiaara .case-prehero{display:block}
+.case.theme-istiaara .case-prehero img{display:block;width:100%;height:auto}
+.case.theme-istiaara .case-close{color:#fff;background:#181622;border:1px solid rgba(255,255,255,.3)}
+.case.theme-istiaara .case-close::before{display:none}
+.case.theme-istiaara .case-hero{padding-block:clamp(2rem,5vh,4rem)}
+.case.theme-istiaara .case-hero h2{font-family:var(--sans);font-weight:800;letter-spacing:-.06em;text-transform:uppercase;color:#fff}
+.case.theme-istiaara .cs-sub{color:#9ADAE4}
+.case.theme-istiaara .cs-sub::before{background:#E16361}
+.case.theme-istiaara .cs-tags span{color:#fff;border-color:rgba(255,255,255,.3)}
+.case.theme-istiaara .case-intro{border-color:rgba(255,255,255,.15)}
+.case.theme-istiaara .case-intro p{color:#d5d0e4}
+.case.theme-istiaara .case-intro>div:first-child p{font-family:var(--sans);font-weight:600;letter-spacing:-.03em;color:#fff}
+.case.theme-istiaara .case-intro>div:first-child p::first-letter{font-size:inherit;float:none;line-height:inherit;padding:0;color:inherit}
+.case.theme-istiaara .case-next{border-color:rgba(255,255,255,.15)}
+.case.theme-istiaara .case-next .lbl{color:#9ADAE4}
+.case.theme-istiaara .case-next button{color:#fff}
+.ist-deck{margin-inline:calc(-1 * var(--pad));background:#181622}
+.ist-deck img{display:block;width:100%;height:auto}
+.ist-panel{padding:clamp(2rem,6vw,6rem) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,7rem);background:#57538B;color:#fff}
+.ist-panel--light{background:#9ADAE4;color:#181622}
+.ist-panel--coral{background:#E16361;color:#fff}
+.ist-panel .ist-kicker,.ist-spread figcaption{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+.ist-panel h3{font-family:var(--sans);font-size:clamp(2.4rem,6vw,6rem);line-height:.93;letter-spacing:-.06em;text-transform:uppercase;margin-top:1.2rem}
+.ist-panel p{max-width:65ch;font-size:clamp(1rem,1.3vw,1.2rem);line-height:1.65}
+.ist-panel p+p{margin-top:1.2rem}
+.ist-panel .ist-verse{font-family:var(--serif);font-size:clamp(1.05rem,1.7vw,1.6rem);line-height:1.6}
+.ist-swatches{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;margin-top:1.8rem}
+.ist-swatches span{display:flex;align-items:end;min-height:clamp(58px,7vw,100px);padding:.6rem;font-size:clamp(9px,.8vw,12px);font-weight:700;letter-spacing:.02em}
+.ist-spread{margin:0;background:#181622;display:flex;flex-direction:column;align-items:center}
+.ist-spread img{width:auto;max-width:min(100%,1180px);max-height:84vh;height:auto;object-fit:contain;display:block;margin:0 auto}
+.ist-spread figcaption{width:100%;max-width:min(100%,1180px);box-sizing:border-box;padding:1rem var(--pad);color:#9ADAE4;background:#181622;text-align:center}
+@media(max-width:720px){
+  .ist-panel{grid-template-columns:1fr}
+  .ist-swatches{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ist-spread img{max-height:none;width:100%}
+}
+
+/* IRTH behind the scenes */
+.case.theme-bags-bts{background:#fff;color:#252525}
+.case.theme-bags-bts .case-doodles{display:none}
+.case.theme-bags-bts .case-prehero{display:flex;justify-content:center;background:#fff;padding:clamp(1rem,3vw,2.5rem) 0}
+.case.theme-bags-bts .case-prehero img{display:block;width:auto;max-width:min(100%,820px);max-height:76vh;height:auto;object-fit:contain;margin:0 auto}
+.case.theme-bags-bts .case-hero h2{font-family:var(--sans);font-weight:800;letter-spacing:-.055em}
+.case.theme-bags-bts .cs-sub::before{background:#f4b52f}
+.case.theme-bags-bts .case-hero .cs-tags span{border-color:#d2951a}
+.bts-deck{margin-inline:calc(-1 * var(--pad));background:#fff;overflow:hidden}
+.bts-deck img{display:block}
+.bts-section{padding:clamp(2rem,6vw,6rem) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(2rem,6vw,7rem);align-items:start}
+.bts-section--gold{background:#f4b52f;color:#242321}
+.bts-section--ink{background:#292c2b;color:#fff}
+.bts-section .bts-kicker,.bts-spread figcaption{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+.bts-section h3{font-family:var(--sans);font-size:clamp(2.4rem,5.8vw,5.5rem);line-height:.98;letter-spacing:-.055em;margin-top:1rem}
+.bts-section p{font-size:clamp(1rem,1.3vw,1.2rem);line-height:1.6;max-width:60ch}
+.bts-section p+p{margin-top:1rem}
+.bts-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:0;padding:0;list-style:none}
+.bts-list li{padding:.85rem 0;border-top:1px solid currentColor;font-size:clamp(.9rem,1.1vw,1.1rem)}
+.bts-spread{margin:0;background:#fbf8f2;display:flex;flex-direction:column;align-items:center;padding:clamp(1.5rem,4vw,3.5rem) var(--pad)}
+.bts-spread img{width:auto;max-width:min(100%,940px);max-height:82vh;height:auto;object-fit:contain;display:block;margin:0 auto;box-shadow:0 12px 36px rgba(0,0,0,.06)}
+.bts-spread figcaption{margin-top:1.2rem;padding:0;color:#614b21;background:transparent;text-align:center}
+/* Warm grainy film effect for on-set shoot spreads */
+.bts-spread--film{background:#161413}
+.bts-spread--film .bts-film-frame{position:relative;display:inline-block;max-width:min(100%,940px);margin:0 auto;overflow:hidden;box-shadow:0 22px 56px rgba(0,0,0,.55)}
+.bts-spread--film .bts-film-frame img{
+  width:100%;height:auto;max-height:82vh;object-fit:contain;display:block;margin:0 auto;box-shadow:none;
+  filter:sepia(.26) saturate(1.22) contrast(1.09) brightness(.96) hue-rotate(-3deg);
+}
+.bts-spread--film .bts-film-frame::after{
+  content:"";
+  position:absolute;inset:0;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  background-size:120px 120px;
+  mix-blend-mode:overlay;
+  opacity:.72;
+  z-index:2;
+}
+.bts-spread--film .bts-film-frame::before{
+  content:"";
+  position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse at center, rgba(245,185,85,.16) 0%, rgba(215,130,45,.24) 60%, rgba(25,18,12,.5) 100%);
+  mix-blend-mode:multiply;
+  opacity:.88;
+  z-index:1;
+}
+.bts-spread--film figcaption{color:#e8d7b8;letter-spacing:.22em}
+.bts-persona{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:#f8f2e7}
+.bts-persona img{width:100%;max-width:100%;height:auto;display:block;object-fit:cover}
+.bts-persona-copy{padding:clamp(2rem,5vw,5rem)}
+.bts-persona-copy h3{font-family:var(--sans);font-size:clamp(2rem,4vw,4rem);line-height:1;letter-spacing:-.04em;margin-bottom:1.5rem}
+.bts-persona-copy p{font-size:clamp(1rem,1.25vw,1.15rem);line-height:1.65}
+.bts-persona-copy p+p{margin-top:1rem}
+.bts-moods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#f8f2e7;gap:8px;padding:8px}
+.bts-moods img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;display:block}
+@media(max-width:720px){
+  .bts-section,.bts-persona{grid-template-columns:1fr}
+  .bts-moods{gap:4px;padding:4px}
+  .bts-spread{padding:1rem 0}
+  .bts-spread img{max-height:none;width:100%;box-shadow:none}
+}
+
 /* Behance Full-Bleed Slide Deck — Never crop any image */
 .cbc-deck{
   margin-inline:calc(-1 * var(--pad));
@@ -1243,13 +1354,15 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
   .work-grid [data-project="launch"]{order:1}
   .work-grid [data-project="valentine"]{order:2}
   .work-grid [data-project="meadows"]{order:3}
-  .work-grid [data-project="cocktail"]{order:4}
-  .work-grid [data-project="beyon"]{order:5}
-  .work-grid [data-project="tucked"]{order:6}
-  .work-grid [data-project="streak"]{order:7}
-  .work-grid [data-project="greentan"]{order:9}
-  .work-grid [data-project="serve"]{order:10}
-  .work-grid [data-project="vanguard"]{order:11}
+  .work-grid [data-project="istiaara"]{order:4}
+  .work-grid [data-project="cocktail"]{order:5}
+  .work-grid [data-project="beyon"]{order:6}
+  .work-grid [data-project="tucked"]{order:7}
+  .work-grid [data-project="streak"]{order:8}
+  .work-grid [data-project="greentan"]{order:10}
+  .work-grid [data-project="serve"]{order:11}
+  .work-grid [data-project="vanguard"]{order:12}
+  .work-grid [data-project="bags-bts"]{order:13}
   .case-gallery figure,.case-gallery figure.tall{grid-column:span 12}
 }
 
@@ -1374,6 +1487,13 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
             <p class="card-tags">IRTH · Valentine Edit</p>
           </div>
         </a>
+        <a class="card card--istiaara reveal" data-project="istiaara" data-ratio="11" data-cursor="view">
+          <div class="card-media"><img src="assets/img/istiaara-poster-mockup.png" width="820" height="820" alt="Isti'aara Spectrum 2022 festival poster on an industrial display" loading="lazy"></div>
+          <div class="card-meta">
+            <h3 class="card-title">Isti'aara</h3>
+            <p class="card-tags">NIFT Delhi · Spectrum 2022 · Event Identity</p>
+          </div>
+        </a>
         <a class="card card--beyon reveal" data-project="beyon" data-ratio="34" data-cursor="view">
           <div class="card-media"><img src="assets/img/beyon-tile.jpg" alt="Beyon — lab-grown diamond shopping app, UI/UX" loading="lazy"></div>
           <div class="card-meta">
@@ -1416,6 +1536,13 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
           <div class="card-meta">
             <h3 class="card-title">Green–Tan Edit</h3>
             <p class="card-tags">IRTH · House of Titan · AW 25</p>
+          </div>
+        </a>
+        <a class="card reveal" data-project="bags-bts" data-ratio="34" data-cursor="view">
+          <div class="card-media"><img src="assets/img/bags-bts-tile.jpg" width="1326" height="1398" alt="IRTH behind-the-scenes model with a green clutch and gold brand mark" loading="lazy"></div>
+          <div class="card-meta">
+            <h3 class="card-title">Bags Behind the Scenes</h3>
+            <p class="card-tags">IRTH · Art Direction · Campaign Photography</p>
           </div>
         </a>
       </div>
@@ -1755,7 +1882,8 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
         var de=Math.sqrt((pmx-cx)*(pmx-cx)+(pmy-cy)*(pmy-cy));
         var inside = hasMouse && pmx>=rx && pmx<=rx+rw && pmy>=ry && pmy<=ry+rh;
         if(inside) anyInside=true;
-        var strTarget=(hasMouse && de<REACH)?1:0, hovTarget=inside?1:0;
+        var staticTile=p.card.dataset.project==="istiaara";
+        var strTarget=(!staticTile && hasMouse && de<REACH)?1:0, hovTarget=(!staticTile && inside)?1:0;
         p.strVel += (strTarget - p.str)*0.08; p.strVel*=0.82; p.str += p.strVel;
         p.hov += (hovTarget - p.hov)*0.12;
         p.mx += (pmx-p.mx)*0.22; p.my += (pmy-p.my)*0.22;
@@ -1824,6 +1952,48 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
 
   /* ---------- Project data ---------- */
   var DATA = {
+    "bags-bts":{ idx:"13 / 13", sub:"IRTH · Art direction & campaign photography", title:"Bags Behind the Scenes",
+      theme:"bags-bts",
+      tags:["Art Direction","Styling","Campaign Photography","Bags"],
+      preHero:'<img src="assets/img/bags-bts-01.jpg" width="2880" height="2880" alt="IRTH campaign portrait with a burgundy leather bag">',
+      intro:[
+        "A closer look at the thinking and people behind IRTH's bags: a brand promise shaped by careful listening, and a campaign built around women moving through the everyday on their own terms.",
+        "From category and consumer direction to on-set photography, the booklet connects the design story with the finished bags and the making of their campaign."
+      ],
+      deck:
+        '<section class="bts-section bts-section--gold"><div><span class="bts-kicker">01 / The IRTH promise</span><h3>Yours to<br>define.</h3></div><div><p>We&#39;re in for the long haul. And as they say, that means moving beyond what meets the eye. We hear you, and have paid a lot of attention to understand you.</p><p>We&#39;ve tried to design every silhouette, conceive every pocket for a real, nuanced, multi-faceted woman. To turn your daily frustrations into pockets of delights. To elevate your everyday. To not get in your way.</p></div></section>'+
+        '<section class="bts-section"><div><span class="bts-kicker">02 / The range</span><h3>Designed for<br>every day.</h3><p>Eight categories, held together by an approach that is chic, refined, effortless, joyful, assertive, mindful, individualistic and full of delight.</p></div><ul class="bts-list"><li>Work bags</li><li>Slings</li><li>Tote bags</li><li>Backpacks</li><li>Shoulder bags</li><li>Wallets &amp; clutches</li><li>Handhelds</li><li>Delights &amp; organisers</li></ul></section>'+
+        '<figure class="bts-spread"><img src="assets/img/bags-bts-03.jpg" width="2880" height="2880" alt="Original IRTH category board with eight bag styles and design pillars" loading="lazy"><figcaption>Categories / Design pillars</figcaption></figure>'+
+        '<div class="bts-persona"><img src="assets/img/bags-bts-romanticists.jpg" width="1354" height="1352" alt="Two women with IRTH bags in a warm yellow campaign portrait" loading="lazy"><div class="bts-persona-copy"><h3>The Romanticists.</h3><p>Active women aged 23–35, with lives that extend beyond work. Feminine and elegant, yet individualistic and effortless; fun-loving, free-spirited and comfortable in their own skin.</p><p>They choose signature pieces that are functional, chic and refined without compromising comfort. Their style expresses care, wonder and confidence.</p></div></div>'+
+        '<div class="bts-moods"><img src="assets/img/bags-bts-mood-1.jpg" width="474" height="632" alt="Romanticist moodboard portrait amid yellow flowers" loading="lazy"><img src="assets/img/bags-bts-mood-2.jpg" width="563" height="702" alt="A woman working beside the sea" loading="lazy"><img src="assets/img/bags-bts-mood-3.jpg" width="564" height="708" alt="Free-spirited fashion portrait beneath an open sky" loading="lazy"></div>'+
+        '<section class="bts-section bts-section--ink"><div><span class="bts-kicker">03 / The shoot</span><h3>Behind the<br>scenes.</h3></div><div><p>The set, the light, the in-between moments. Across four contact-sheet spreads, the bags move between portrait, product detail and the wider scene of the shoot.</p><p>Art direction: Saanjali Kumar<br>Styling: Saanjali Kumar<br>Photography: Sumit Jangra<br>Models: Akansha &amp; Gurmehr Gulati</p></div></section>'+
+        '<figure class="bts-spread bts-spread--film"><div class="bts-film-frame"><img src="assets/img/bags-bts-08.jpg" width="2880" height="2880" alt="Behind-the-scenes contact sheet of cream and sage IRTH clutches with two models" loading="lazy"></div><figcaption>On set / 01</figcaption></figure>'+
+        '<figure class="bts-spread bts-spread--film"><div class="bts-film-frame"><img src="assets/img/bags-bts-09.jpg" width="2880" height="2880" alt="Behind-the-scenes contact sheet of ivory shoulder and sage tote bags" loading="lazy"></div><figcaption>On set / 02</figcaption></figure>'+
+        '<figure class="bts-spread bts-spread--film"><div class="bts-film-frame"><img src="assets/img/bags-bts-10.jpg" width="2880" height="2880" alt="Behind-the-scenes contact sheet of navy and burgundy IRTH bags" loading="lazy"></div><figcaption>On set / 03</figcaption></figure>'+
+        '<figure class="bts-spread bts-spread--film"><div class="bts-film-frame"><img src="assets/img/bags-bts-11.jpg" width="2880" height="2880" alt="Behind-the-scenes contact sheet with navy accessories and an ivory tote" loading="lazy"></div><figcaption>On set / 04</figcaption></figure>'+
+        '<figure class="bts-spread"><img src="assets/img/bags-bts-06.jpg" width="2880" height="2880" alt="IRTH campaign portrait with cream clutch and original shoot credits" loading="lazy"><figcaption>The people behind the campaign</figcaption></figure>'
+    },
+    istiaara:{ idx:"05 / 12", sub:"Spectrum 2022 · NIFT Delhi · Event branding", title:"Isti'aara",
+      theme:"istiaara",
+      tags:["Festival Identity","Graphics","Print","Digital"],
+      preHero:'<img src="assets/img/istiaara-passes.png" width="1600" height="980" alt="Isti&#39;aara Spectrum 2022 admission passes in violet and blue">',
+      intro:[
+        "Isti'aara means metaphor. The identity for Spectrum 2022 imagines a meeting of worlds and a festival waiting to be deciphered.",
+        "Designed for NIFT Delhi's annual cultural event, the system moves from logo and colour studies to social posts, invitations, admission passes, team IDs, posters and wayfinding."
+      ],
+      deck:
+        '<section class="ist-panel"><div><span class="ist-kicker">01 / Design brief &amp; theme</span><h3>A spectrum<br>waiting.</h3><p>To design the branding and graphics for Spectrum 2022 for NIFT Delhi. Spectrum is an annual cultural event of NIFT where students of the institute and from other leading educational institutes in and around Delhi/NCR participate in events spanning performing arts, sports, debates, fashion shows and literature.</p><p><strong>Isti&#39;aara (इस्ति&#39;आरा)</strong> means &ldquo;Metaphor&rdquo;.</p></div><div><p class="ist-verse">Panels of truth are often regarded as the Golden Gates<br>Remnants of time and trickled down fates.<br><br>From one chapter of life into another, spectators await a mystical reveal, an unsurpassed change. They await adventures and riddles of mysteries and mirth.<br>Where every passing moment lingers longer than it seems<br>Into a limbo layered in soft shades,<br>This is an event unseen<br>This is a Spectrum waiting to happen.<br>Wrapping you up in a haze of colors<br>Glittering you with the dust of passing wings in the wind<br>Singing to you longing melodies of the mers<br>Breathing the whistles of willows and boughs.<br><br>This is a Spectrum, waiting to be deciphered.</p></div></section>'+
+        '<figure class="ist-spread"><img src="assets/img/istiaara-spread-01.jpg" width="3456" height="2880" alt="Original brief and theme spread with six surreal moodboard images" loading="lazy"><figcaption>01 / Brief, theme &amp; visual research</figcaption></figure>'+
+        '<section class="ist-panel ist-panel--light"><div><span class="ist-kicker">02 / Identity system</span><h3>Two worlds<br>intersect.</h3></div><div><p>There are magical ways in which everything falls into place when you let go of the illusion of control. This logo is the meeting place for two very unusual verses. The place where two different worlds, longing to cross paths, finally intersect and meet; almost like they belong together - in a parallel universe.</p><p><strong>Fonts:</strong> Teko for the display lettering; Lato as the body font.</p><p><strong>Colour palette:</strong></p><div class="ist-swatches"><span style="background:#E16361;color:#fff">#E16361</span><span style="background:#F7A374;color:#181622">#F7A374</span><span style="background:#CD3C69;color:#fff">#CD3C69</span><span style="background:#FDB8CA;color:#181622">#FDB8CA</span><span style="background:#57538B;color:#fff">#57538B</span><span style="background:#99AAD8;color:#181622">#99AAD8</span><span style="background:#305071;color:#fff">#305071</span><span style="background:#9ADAE4;color:#181622">#9ADAE4</span><span style="background:#305C6B;color:#fff">#305C6B</span><span style="background:#8FD4CB;color:#181622">#8FD4CB</span><span style="background:#528458;color:#fff">#528458</span><span style="background:#D9FFE3;color:#181622">#D9FFE3</span></div></div></section>'+
+        '<figure class="ist-spread"><img src="assets/img/istiaara-spread-02.jpg" width="3456" height="2880" alt="Original logo development, twelve-colour palette, typography and identity mockups" loading="lazy"><figcaption>02 / Logo, colour, type &amp; applications</figcaption></figure>'+
+        '<section class="ist-panel"><div><span class="ist-kicker">03 / Invitations &amp; digital</span><h3>It&#39;s time.</h3></div><div><p>Carousel posts designed as the introductory assets for Spectrum &#39;22, each at 1080 × 1080 px: &ldquo;We are back&rdquo;, &ldquo;Spectrum 2022&rdquo; and &ldquo;It&#39;s time&rdquo;.</p><p>An invitation designed for dignitaries and faculty members extends the identity into print.</p></div></section>'+
+        '<figure class="ist-spread"><img src="assets/img/istiaara-spread-03.jpg" width="3456" height="2880" alt="Original three social carousel creatives, phone mockup, printed invitation and invitation mockup" loading="lazy"><figcaption>03 / Social carousel &amp; invitation</figcaption></figure>'+
+        '<section class="ist-panel ist-panel--coral"><div><span class="ist-kicker">04 / At the festival</span><h3>Access<br>granted.</h3></div><div><p>The 6 × 3 in festival pass includes a QR code linking to the itinerary. Security and coverage teams have their own 2.5 × 3.5 in ID tags, with both finished mockups and flat artwork shown below.</p></div></section>'+
+        '<figure class="ist-spread"><img src="assets/img/istiaara-spread-04.jpg" width="3456" height="2880" alt="Original festival pass mockup and flat design, security and coverage ID tag mockups and flat artwork" loading="lazy"><figcaption>04 / Passes &amp; team IDs</figcaption></figure>'+
+        '<section class="ist-panel"><div><span class="ist-kicker">05 / In the city</span><h3>Find your<br>way in.</h3></div><div><p>An A4 introductory poster for Spectrum 2022 at NIFT Delhi appears in coral and violet variants, alongside an installed poster mockup.</p><p>A map designed for easy navigation by participants and visitors was also made available digitally through QR codes placed around the institute.</p></div></section>'+
+        '<figure class="ist-spread"><img src="assets/img/istiaara-spread-05.jpg" width="3456" height="2880" alt="Original coral and violet Spectrum posters, installed poster and festival wayfinding map billboard" loading="lazy"><figcaption>05 / Posters &amp; wayfinding</figcaption></figure>'+
+        '<figure class="ist-spread"><img src="assets/img/istiaara-spread-06.jpg" width="3456" height="2880" alt="Final iridescent identity symbol over the monochrome surreal festival landscape" loading="lazy"><figcaption>06 / Final visual</figcaption></figure>'
+    },
     comeback:{ idx:"01 / 11", sub:"Physiotherapy & Rehab · Brand Identity", title:"Come Back Club",
       theme:"comeback",
       tags:["Brand Identity","Visual System","Print & OOH","Digital"],
@@ -2530,7 +2700,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
         ]}
       ] }
   };
-  var ORDER = ["comeback","launch","valentine","meadows","cocktail","beyon","tucked","streak","greentan","serve","vanguard"];
+  var ORDER = ["comeback","launch","valentine","meadows","istiaara","cocktail","beyon","tucked","streak","greentan","serve","vanguard","bags-bts"];
 
   /* ---------- Case study ---------- */
   var caseEl = document.getElementById("case");
@@ -2647,7 +2817,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
   function openCase(key){
     var d = DATA[key]; if(!d) return;
     currentKey = key;
-    caseEl.classList.remove("theme-comeback","theme-serve","theme-launch","theme-streak","theme-tucked","theme-cocktail","theme-valentine","theme-meadows","theme-vanguard","theme-beyon","theme-greentan");
+    caseEl.classList.remove("theme-comeback","theme-serve","theme-launch","theme-streak","theme-tucked","theme-cocktail","theme-valentine","theme-meadows","theme-vanguard","theme-beyon","theme-greentan","theme-istiaara","theme-bags-bts");
     if(d.theme) caseEl.classList.add("theme-"+d.theme);
     if(csPreHero) csPreHero.innerHTML = d.preHero || "";
     csSub.textContent = d.sub;
@@ -2655,7 +2825,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
     csTags.innerHTML = d.tags.map(function(t){return "<span>"+t+"</span>";}).join("");
     csIntro.innerHTML = "<div><p>"+d.intro[0]+"</p></div><div><p>"+d.intro[1]+"</p></div>";
     if(d.deck){
-      csGallery.className = "cbc-deck";
+      csGallery.className = key==="istiaara" ? "ist-deck" : key==="bags-bts" ? "bts-deck" : "cbc-deck";
       csGallery.innerHTML = d.deck;
     } else if(d.collage){
       csGallery.className = "meadows-collage";
