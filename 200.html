@@ -1351,18 +1351,18 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
   /* mobile-only hierarchy: flatten columns and order tiles explicitly */
   .work-grid .col{display:contents}
   .work-grid [data-project="comeback"]{order:0}
-  .work-grid [data-project="launch"]{order:1}
-  .work-grid [data-project="valentine"]{order:2}
-  .work-grid [data-project="meadows"]{order:3}
-  .work-grid [data-project="istiaara"]{order:4}
-  .work-grid [data-project="cocktail"]{order:5}
-  .work-grid [data-project="beyon"]{order:6}
-  .work-grid [data-project="tucked"]{order:7}
-  .work-grid [data-project="streak"]{order:8}
+  .work-grid [data-project="istiaara"]{order:1}
+  .work-grid [data-project="bags-bts"]{order:2}
+  .work-grid [data-project="launch"]{order:3}
+  .work-grid [data-project="valentine"]{order:4}
+  .work-grid [data-project="meadows"]{order:5}
+  .work-grid [data-project="cocktail"]{order:6}
+  .work-grid [data-project="beyon"]{order:7}
+  .work-grid [data-project="tucked"]{order:8}
+  .work-grid [data-project="streak"]{order:9}
   .work-grid [data-project="greentan"]{order:10}
   .work-grid [data-project="serve"]{order:11}
   .work-grid [data-project="vanguard"]{order:12}
-  .work-grid [data-project="bags-bts"]{order:13}
   .case-gallery figure,.case-gallery figure.tall{grid-column:span 12}
 }
 
@@ -1478,6 +1478,13 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
       </div>
       <!-- Column 2 -->
       <div class="col col-2">
+        <a class="card card--istiaara reveal" data-project="istiaara" data-ratio="11" data-cursor="view">
+          <div class="card-media"><img src="assets/img/istiaara-poster-mockup.png" width="820" height="820" alt="Isti'aara Spectrum 2022 festival poster on an industrial display" loading="lazy"></div>
+          <div class="card-meta">
+            <h3 class="card-title">Isti'aara</h3>
+            <p class="card-tags">NIFT Delhi · Spectrum 2022 · Event Identity</p>
+          </div>
+        </a>
         <a class="card card--valentine reveal" data-project="valentine" data-ratio="34" data-cursor="view">
           <div class="card-media is-video">
             <video src="assets/video/valentine-tile.mp4" poster="assets/img/valentine-tile-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
@@ -1485,13 +1492,6 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
           <div class="card-meta">
             <h3 class="card-title">With Love</h3>
             <p class="card-tags">IRTH · Valentine Edit</p>
-          </div>
-        </a>
-        <a class="card card--istiaara reveal" data-project="istiaara" data-ratio="11" data-cursor="view">
-          <div class="card-media"><img src="assets/img/istiaara-poster-mockup.png" width="820" height="820" alt="Isti'aara Spectrum 2022 festival poster on an industrial display" loading="lazy"></div>
-          <div class="card-meta">
-            <h3 class="card-title">Isti'aara</h3>
-            <p class="card-tags">NIFT Delhi · Spectrum 2022 · Event Identity</p>
           </div>
         </a>
         <a class="card card--beyon reveal" data-project="beyon" data-ratio="34" data-cursor="view">
@@ -1513,6 +1513,13 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
       </div>
       <!-- Column 3 -->
       <div class="col col-3">
+        <a class="card reveal" data-project="bags-bts" data-ratio="34" data-cursor="view">
+          <div class="card-media"><img src="assets/img/bags-bts-tile.jpg" width="1326" height="1398" alt="IRTH behind-the-scenes model with a green clutch and gold brand mark" loading="lazy"></div>
+          <div class="card-meta">
+            <h3 class="card-title">Bags Behind the Scenes</h3>
+            <p class="card-tags">IRTH · Art Direction · Campaign Photography</p>
+          </div>
+        </a>
         <a class="card card--meadows reveal" data-project="meadows" data-ratio="34" data-cursor="view">
           <div class="card-media is-video">
             <video src="assets/video/meadows-tile.mp4" poster="assets/img/meadows-tile-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
@@ -1536,13 +1543,6 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
           <div class="card-meta">
             <h3 class="card-title">Green–Tan Edit</h3>
             <p class="card-tags">IRTH · House of Titan · AW 25</p>
-          </div>
-        </a>
-        <a class="card reveal" data-project="bags-bts" data-ratio="34" data-cursor="view">
-          <div class="card-media"><img src="assets/img/bags-bts-tile.jpg" width="1326" height="1398" alt="IRTH behind-the-scenes model with a green clutch and gold brand mark" loading="lazy"></div>
-          <div class="card-meta">
-            <h3 class="card-title">Bags Behind the Scenes</h3>
-            <p class="card-tags">IRTH · Art Direction · Campaign Photography</p>
           </div>
         </a>
       </div>
@@ -1952,7 +1952,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
 
   /* ---------- Project data ---------- */
   var DATA = {
-    "bags-bts":{ idx:"13 / 13", sub:"IRTH · Art direction & campaign photography", title:"Bags Behind the Scenes",
+    "bags-bts":{ idx:"03 / 13", sub:"IRTH · Art direction & campaign photography", title:"Bags Behind the Scenes",
       theme:"bags-bts",
       tags:["Art Direction","Styling","Campaign Photography","Bags"],
       preHero:'<img src="assets/img/bags-bts-01.jpg" width="2880" height="2880" alt="IRTH campaign portrait with a burgundy leather bag">',
@@ -1973,7 +1973,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
         '<figure class="bts-spread bts-spread--film"><div class="bts-film-frame"><img src="assets/img/bags-bts-11.jpg" width="2880" height="2880" alt="Behind-the-scenes contact sheet with navy accessories and an ivory tote" loading="lazy"></div><figcaption>On set / 04</figcaption></figure>'+
         '<figure class="bts-spread"><img src="assets/img/bags-bts-06.jpg" width="2880" height="2880" alt="IRTH campaign portrait with cream clutch" loading="lazy"></figure>'
     },
-    istiaara:{ idx:"05 / 12", sub:"Spectrum 2022 · NIFT Delhi · Event branding", title:"Isti'aara",
+    istiaara:{ idx:"02 / 13", sub:"Spectrum 2022 · NIFT Delhi · Event branding", title:"Isti'aara",
       theme:"istiaara",
       tags:["Festival Identity","Graphics","Print","Digital"],
       preHero:'<img src="assets/img/istiaara-passes.png" width="1600" height="980" alt="Isti&#39;aara Spectrum 2022 admission passes in violet and blue">',
@@ -2700,7 +2700,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
         ]}
       ] }
   };
-  var ORDER = ["comeback","launch","valentine","meadows","istiaara","cocktail","beyon","tucked","streak","greentan","serve","vanguard","bags-bts"];
+  var ORDER = ["comeback","istiaara","bags-bts","launch","valentine","meadows","cocktail","beyon","tucked","streak","greentan","serve","vanguard"];
 
   /* ---------- Case study ---------- */
   var caseEl = document.getElementById("case");
