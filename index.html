@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Didact+Gothic&amp;family=Geom:wght@400;600;700&amp;display=swap" rel="stylesheet" />
 <style>
 /* ============================ FONTS ============================ */
 @font-face{
@@ -739,40 +740,99 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
 .theme-vanguard .lb-color::before{content:"";width:clamp(48px,6vw,74px);height:clamp(48px,6vw,74px);border-radius:50%;background:radial-gradient(circle at 34% 30%,#3a1016,#0e0608);box-shadow:inset 0 1px 2px rgba(160,40,60,.5),0 12px 26px -12px rgba(20,8,10,.7);flex:none}
 .theme-vanguard .lb-color .big{font-family:var(--serif);color:#2a1418}
 
-/* ===== Beyon — diamond, fashion-forward, crimson ===== */
-.case.theme-beyon{background:linear-gradient(180deg,#fbf9fb 0%,#f5f0f4 52%,#efe8ee 100%)}
-.case.theme-beyon::before{
-  content:"";position:fixed;inset:-25%;z-index:0;pointer-events:none;
+/* ===== Beyon — LGD shopping website ===== */
+.case.theme-beyon{
+  --by-red:#d30b39;--by-deep-red:#a00828;--by-ink:#3c3c3c;--by-surface:#f7f7f7;--by-gold:#c5a575;
+  --by-gradient:linear-gradient(135deg,var(--by-red),var(--by-deep-red));
+  --ink:#3c3c3c;--muted:#66574b;--line:rgba(102,87,75,.25);
+  --sans:"Geom",ui-sans-serif,system-ui,sans-serif;--serif:"Didact Gothic",var(--sans);
   background:
-    radial-gradient(38% 42% at 18% 18%, rgba(200,16,46,.2), transparent 60%),
-    radial-gradient(34% 40% at 82% 14%, rgba(210,190,220,.6), transparent 62%),
-    radial-gradient(44% 48% at 76% 84%, rgba(120,140,190,.24), transparent 64%),
-    radial-gradient(40% 44% at 18% 88%, rgba(200,16,46,.12), transparent 62%);
-  filter:blur(72px) saturate(115%);
-  animation:caseField 26s ease-in-out infinite alternate;
+    radial-gradient(ellipse at top right,#e49aa6 0%,#f3ccd2 24%,transparent 60%),
+    linear-gradient(145deg,#fff 25%,#fbf8f2 52%,#e7d2b5 100%);
+  color:var(--ink);font-family:var(--sans);
 }
-.case.theme-beyon .case-doodles{
-  opacity:.13;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 100 100' fill='none' stroke='%23c8102e' stroke-width='1.1' stroke-linejoin='round'%3E%3Cpath d='M28 22 L72 22 L88 40 L50 86 L12 40 Z'/%3E%3Cpath d='M12 40 L88 40'/%3E%3Cpath d='M28 22 L40 40 L50 86'/%3E%3Cpath d='M72 22 L60 40 L50 86'/%3E%3Cpath d='M40 40 L60 40'/%3E%3C/svg%3E");
-  background-repeat:no-repeat;background-position:right max(2vw,1.5rem) bottom 4vh;background-size:auto 34vh;
+.case.theme-beyon .case-doodles{display:none}
+.case.theme-beyon .case-close{background:#fbf8f2;border:1px solid var(--line)}
+.case.theme-beyon .case-close::before{display:none}
+.case.theme-beyon .case-intro p{color:var(--ink)}
+.case.theme-beyon .case-intro>div:first-child p::first-letter{font-size:inherit;float:none;line-height:inherit;padding:0}
+.case.theme-beyon .case-hero .cs-tags span:hover{background:#efe4d3;border-color:var(--by-gold);color:var(--ink)}
+.case.theme-beyon .case-role{font-weight:600}
+.beyon-vision{
+  display:grid;gap:clamp(1rem,2.5vw,2rem);padding:clamp(1.5rem,4vw,3.2rem);
+  background:linear-gradient(135deg,rgba(211,11,57,.06) 0%,rgba(197,165,117,.12) 100%),#ffffff;
+  border-inline-start:4px solid var(--by-red);border:1px solid var(--line);border-inline-start-width:4px;
 }
-.case.theme-beyon .case-hero h2{color:#1c1a20}
-.case.theme-beyon .case-close{color:#c8102e}
-.theme-beyon .lb-white{background:#fdfbfd}
-.theme-beyon .lb-glass{background:transparent}
-.theme-beyon .lb-label,.theme-beyon .lb-sec .lb-label{color:#c8102e}
-.theme-beyon .lb-sec h3{color:#1c1a20;letter-spacing:-.01em}
-.theme-beyon .lb-sec p{color:#463f48}
-.theme-beyon .lb-note .k,.theme-beyon .lb-meta .k,.theme-beyon .lb-fig figcaption,.theme-beyon .lb-figrow figcaption{color:#c8102e}
-.theme-beyon .lb-note .v,.theme-beyon .lb-meta .v{color:#463f48}
-.theme-beyon .lb-meta{border-top-color:rgba(200,16,46,.18)}
-.theme-beyon .lb-pills span{color:#b01029;border-color:rgba(200,16,46,.36);background:rgba(255,255,255,.55)}
-.theme-beyon .lb-fig img,.theme-beyon .lb-figrow img{border-radius:20px;box-shadow:0 26px 60px -30px rgba(28,22,34,.5)}
-.theme-beyon .lb-video video{border-radius:26px;box-shadow:0 26px 60px -30px rgba(28,22,34,.55)}
-/* smaller app screens (−40%) */
-.theme-beyon .lb-figrow figure{display:flex;flex-direction:column;align-items:center}
-.theme-beyon .lb-figrow img{width:60%}
-.theme-beyon .lb-fig img{max-width:60%}
+.beyon-vision-quote{
+  font:400 clamp(1.25rem,2.8vw,2rem)/1.3 var(--serif);color:var(--by-deep-red);letter-spacing:-.015em;margin:0;
+}
+.beyon-vision-pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(1rem,2vw,2rem);margin-top:.5rem;border-top:1px solid var(--line);padding-top:1.25rem}
+.beyon-pillar{display:grid;gap:.35rem}
+.beyon-pillar strong{font:600 .8rem/1.2 var(--serif);letter-spacing:.08em;text-transform:uppercase;color:var(--by-deep-red)}
+.beyon-pillar p{font-size:.92rem;line-height:1.55;color:var(--ink);margin:0}
+.beyon-deck{min-width:0;width:100%;max-width:1440px;justify-self:center;display:grid;gap:clamp(2rem,6vw,5.5rem)}
+.beyon-index{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid var(--line)}
+.beyon-index button{display:grid;gap:.45rem;min-height:5rem;text-align:left;padding:.8rem clamp(.8rem,2vw,1.5rem);border-inline-end:1px solid var(--line);font-size:.9rem}
+.beyon-index button:last-child{border-inline-end:0}
+.beyon-index button span{font-size:.75rem;letter-spacing:.1em}
+.beyon-index button:hover,.beyon-index button:focus-visible{background:#efe4d3;color:var(--ink)}
+.beyon-chapter{
+  min-width:0;display:grid;gap:clamp(1.25rem,3vw,2.75rem);padding:clamp(1.2rem,4vw,3.8rem);
+  background:var(--by-surface);color:var(--by-ink);--by-rule:#ded7d5;--by-accent:var(--by-deep-red);scroll-margin-top:clamp(1rem,3vh,2rem);
+}
+.beyon-chapter--gold{background:#efe4d3}
+.beyon-chapter--warm{background:#f6efe5}
+.beyon-chapter-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(.65rem,3vw,2rem);align-items:end;border-bottom:1px solid var(--by-rule);padding-bottom:clamp(1rem,2.5vw,2rem)}
+.beyon-chapter-head p{max-width:44ch;line-height:1.55}
+.beyon-chapter-head h3{margin-top:.25rem}
+.beyon-chapter .beyon-kicker,.beyon-chapter figcaption,.beyon-insight strong{color:var(--by-accent)}
+.beyon-chapter h3,.beyon-head h3{font:400 clamp(2rem,4.7vw,4.5rem)/1.05 var(--serif);letter-spacing:-.025em}
+.beyon-stage{display:grid;gap:clamp(1rem,3vw,2.5rem);align-items:center}
+.beyon-stage--login{grid-template-columns:minmax(0,3fr) minmax(0,1fr)}
+.beyon-stage--menu{grid-template-columns:minmax(0,1fr) minmax(0,3fr)}
+.beyon-stage--product{grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);align-items:start}
+.beyon-stage--checkout{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}
+.beyon-stage .beyon-phone{width:100%;max-width:290px;justify-self:center}
+.beyon-stack{min-width:0;display:grid;gap:clamp(1rem,2.5vw,2rem)}
+.beyon-strip{
+  display:grid;grid-template-columns:repeat(var(--screens,3),minmax(0,1fr));gap:clamp(.75rem,2vw,1.5rem);
+  width:100%;max-width:1040px;justify-self:center;align-items:start;
+}
+.beyon-strip--pair{--screens:2;max-width:540px}
+.beyon-strip--four{--screens:4}
+.beyon-state-label{font:400 .86rem/1.3 var(--serif);letter-spacing:.1em;text-transform:uppercase;color:var(--by-accent);padding-bottom:.65rem;border-bottom:1px solid var(--by-rule)}
+.beyon-insight{display:grid;gap:.45rem;padding:1rem clamp(.8rem,2vw,1.4rem);border-inline-start:2px solid var(--by-accent);line-height:1.5}
+.beyon-insight strong{font:400 .8rem/1.25 var(--serif);letter-spacing:.1em;text-transform:uppercase}
+.beyon-checkout-path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;padding:0;gap:.4rem}
+.beyon-checkout-path li{padding:.6rem 0;border-top:2px solid var(--by-accent);font:400 .8rem/1.35 var(--serif);letter-spacing:.06em;text-transform:uppercase}
+.beyon-section{min-width:0;display:grid;gap:clamp(1rem,3vw,2.4rem);border-top:1px solid var(--line);padding-top:clamp(1.5rem,4vw,3rem)}
+.beyon-head{display:grid;gap:.55rem;max-width:66ch}
+.beyon-kicker,.beyon-deck figcaption{font-family:var(--serif);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+.beyon-head p,.beyon-panel p{line-height:1.55}
+.beyon-deck figure{margin:0;min-width:0}
+.beyon-deck img,.beyon-deck video{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--by-surface)}
+.beyon-chapter img,.beyon-chapter video{border-color:var(--by-rule)}
+.beyon-chapter video{background:var(--by-ink)}
+.beyon-deck figcaption{margin-top:.65rem}
+.beyon-design{display:grid;gap:clamp(.85rem,2.2vw,1.65rem);grid-template-columns:repeat(2,minmax(0,1fr))}
+.beyon-panel{display:grid;align-content:start;gap:1rem;background:var(--by-surface);color:var(--by-ink);padding:clamp(1rem,3vw,2rem)}
+.beyon-panel h4{font-weight:700}
+.beyon-mood{display:grid;grid-template-columns:1fr 1fr;gap:.65rem}
+.beyon-mood img{aspect-ratio:1;object-fit:cover}
+.beyon-type h5{font:400 clamp(2rem,5vw,4rem)/1.05 var(--serif);margin:0}
+.beyon-type .beyon-ui-sample{font:700 .8rem/1.2 var(--serif);letter-spacing:.08em;background:var(--by-gradient);color:#fff;padding:.8rem 1rem;justify-self:start}
+.beyon-swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:.5rem;list-style:none;padding:0}
+.beyon-swatches li{display:grid;align-content:end;gap:.2rem;min-height:6rem;padding:.65rem;font-size:.8rem;border:1px solid #e0e0e0}
+@media (max-width:760px){
+  .beyon-chapter-head,.beyon-stage,.beyon-design{grid-template-columns:minmax(0,1fr)}
+  .beyon-strip{grid-template-columns:repeat(2,minmax(0,1fr));max-width:540px}
+}
+@media (max-width:560px){
+  .beyon-index{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .beyon-index button{min-height:3.3rem;border:1px solid var(--line)}
+  .beyon-index button:last-child{grid-column:1 / -1;border-inline-end:1px solid var(--line)}
+  .beyon-checkout-path{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 
 /* ===== Green–Tan Edit — evergreen & tan, earthy botanical ===== */
 .case.theme-greentan{background:linear-gradient(180deg,#f2f1e7 0%,#edefe2 52%,#e6ecdc 100%)}
@@ -881,6 +941,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
   border-top-color:rgba(255,255,255,.14);padding:clamp(1.8rem,4vh,3rem) 0 clamp(2.2rem,5vh,3.6rem);
 }
 .case.theme-comeback .case-intro p{color:rgba(246,243,253,.74)}
+.case.theme-comeback .case-intro .case-role{color:#b996ff}
 .case.theme-comeback .case-intro>div:first-child p{
   font-family:var(--cbc-font);font-weight:600;color:#ffffff;letter-spacing:-.02em;
 }
@@ -946,6 +1007,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
 .case.theme-bags-bts .case-hero h2{font-family:var(--sans);font-weight:800;letter-spacing:-.055em}
 .case.theme-bags-bts .cs-sub::before{background:#f4b52f}
 .case.theme-bags-bts .case-hero .cs-tags span{border-color:#d2951a}
+.case.theme-bags-bts .case-intro .case-role{color:#805105}
 .bts-deck{margin-inline:calc(-1 * var(--pad));background:#fff;overflow:hidden}
 .bts-deck img{display:block}
 .bts-section{padding:clamp(2rem,6vw,6rem) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(2rem,6vw,7rem);align-items:start}
@@ -1297,6 +1359,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
 .case-intro>div:first-child p{font-family:var(--serif);font-size:clamp(1.35rem,2.4vw,2rem);line-height:1.35;color:var(--ink)}
 .case-intro>div:first-child p::first-letter{font-size:3.4em;float:left;line-height:.78;padding:.06em .12em 0 0;font-weight:400}
 .case-intro p+p{margin-top:1rem}
+.case-intro .case-role{grid-column:1 / -1;border-inline-start:3px solid currentColor;padding-inline-start:1rem}
 .case-gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(.8rem,1.6vw,1.4rem)}
 .case-gallery figure{background:#000;border-radius:2px;overflow:hidden;grid-column:span 6;position:relative}
 .case-gallery figure.wide{grid-column:span 12}
@@ -1334,21 +1397,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
   .work-grid{gap:clamp(3rem,7.2vw,6.6rem)}
 }
 @media (max-width:1024px){
-  .work-grid{flex-wrap:wrap}
-  .col{flex:1 1 46%}
-  .col-3{flex-basis:100%;flex-direction:row;flex-wrap:wrap;margin-top:0}
-  .col-3 .card,.col-3 .cta-card{flex:1 1 46%}  .col-2{margin-top:clamp(2rem,6vh,4rem)}
-}
-@media (max-width:720px){
-  .about .cols{grid-template-columns:1fr}
-  .contact-grid{grid-template-columns:1fr}
-  .case-intro{grid-template-columns:1fr}    .case-intro>div:first-child p::first-letter{font-size:2.8em}  .connect-cta .cta-full{display:none}  .connect-cta .cta-short{display:inline}
-}
-@media (max-width:560px){
-  .work-grid{flex-direction:column;gap:clamp(2.4rem,7vh,4rem)}
-  .col,.col-2,.col-3{flex-basis:100%;margin-top:0;flex-direction:column}
-  .col-3 .card,.col-3 .cta-card{flex-basis:100%}
-  /* mobile-only hierarchy: flatten columns and order tiles explicitly */
+  .work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));row-gap:clamp(2.4rem,7vh,4rem)}
   .work-grid .col{display:contents}
   .work-grid [data-project="comeback"]{order:0}
   .work-grid [data-project="istiaara"]{order:1}
@@ -1356,13 +1405,21 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
   .work-grid [data-project="launch"]{order:3}
   .work-grid [data-project="valentine"]{order:4}
   .work-grid [data-project="meadows"]{order:5}
-  .work-grid [data-project="cocktail"]{order:6}
-  .work-grid [data-project="beyon"]{order:7}
+  .work-grid [data-project="beyon"]{order:6}
+  .work-grid [data-project="cocktail"]{order:7}
   .work-grid [data-project="tucked"]{order:8}
   .work-grid [data-project="streak"]{order:9}
   .work-grid [data-project="greentan"]{order:10}
   .work-grid [data-project="serve"]{order:11}
   .work-grid [data-project="vanguard"]{order:12}
+}
+@media (max-width:720px){
+  .about .cols{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .case-intro{grid-template-columns:1fr}    .case-intro>div:first-child p::first-letter{font-size:2.8em}  .connect-cta .cta-full{display:none}  .connect-cta .cta-short{display:inline}
+}
+@media (max-width:560px){
+  .work-grid{grid-template-columns:minmax(0,1fr)}
   .case-gallery figure,.case-gallery figure.tall{grid-column:span 12}
 }
 
@@ -1452,11 +1509,11 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
             <p class="card-tags">IRTH · House of Titan · A/W 24</p>
           </div>
         </a>
-        <a class="card card--cocktail reveal" data-project="cocktail" data-ratio="11" data-cursor="view">
-          <div class="card-media"><img src="assets/img/cocktail-nysour-bag.jpg" alt="Signature Sips — cocktail-inspired leather bags" loading="lazy"></div>
+        <a class="card card--beyon reveal" data-project="beyon" data-ratio="34" data-cursor="view">
+          <div class="card-media"><img src="assets/img/beyon-tile.jpg" width="903" height="1304" alt="Beyon jewellery categories displayed in a phone mockup" loading="lazy"></div>
           <div class="card-meta">
-            <h3 class="card-title">Signature Sips</h3>
-            <p class="card-tags">Iconic Mixes · Concept</p>
+            <h3 class="card-title">Beyon LGD shopping website</h3>
+            <p class="card-tags">Product Management &amp; UI/UX · AI Vibe Coded</p>
           </div>
         </a>
         <a class="card card--streak reveal" data-project="streak" data-ratio="11" data-cursor="view">
@@ -1494,11 +1551,11 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
             <p class="card-tags">IRTH · Valentine Edit</p>
           </div>
         </a>
-        <a class="card card--beyon reveal" data-project="beyon" data-ratio="34" data-cursor="view">
-          <div class="card-media"><img src="assets/img/beyon-tile.jpg" alt="Beyon — lab-grown diamond shopping app, UI/UX" loading="lazy"></div>
+        <a class="card card--cocktail reveal" data-project="cocktail" data-ratio="11" data-cursor="view">
+          <div class="card-media"><img src="assets/img/cocktail-nysour-bag.jpg" alt="Signature Sips — cocktail-inspired leather bags" loading="lazy"></div>
           <div class="card-meta">
-            <h3 class="card-title">Beyon Shopping App</h3>
-            <p class="card-tags">Product Management &amp; UI/UX · AI Vibe Coded</p>
+            <h3 class="card-title">Signature Sips</h3>
+            <p class="card-tags">Iconic Mixes · Concept</p>
           </div>
         </a>
         <a class="card card--vanguard reveal" data-project="vanguard" data-ratio="34" data-cursor="view">
@@ -1955,6 +2012,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
     "bags-bts":{ idx:"03 / 13", sub:"IRTH · Art direction & campaign photography", title:"Bags Behind the Scenes",
       theme:"bags-bts",
       tags:["Art Direction","Styling","Campaign Photography","Bags"],
+      role:"Led art direction and styling for the photoshoot of the IRTH handbags I designed.",
       preHero:'<img src="assets/img/bags-bts-01.jpg" width="2880" height="2880" alt="IRTH campaign portrait with a burgundy leather bag">',
       intro:[
         "A closer look at the thinking and people behind IRTH's bags: a brand promise shaped by careful listening, and a campaign built around women moving through the everyday on their own terms.",
@@ -1997,6 +2055,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
     comeback:{ idx:"01 / 11", sub:"Physiotherapy & Rehab · Brand Identity", title:"Come Back Club",
       theme:"comeback",
       tags:["Brand Identity","Visual System","Print & OOH","Digital"],
+      role:"Conceptualised and branded a physiotherapy clinic end to end for the most prominent up-and-coming physiotherapist in Bengaluru, the Silicon Valley of India.",
       preHero:
         '<div class="cbc-hero-flicker" aria-label="Come Back Club Hero Animation">'+
           '<img class="cbc-hf-base" src="assets/img/Hero1.png" width="3281" height="1875" alt="Come Back Club">'+
@@ -2620,31 +2679,95 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
           {meta:[["Type","Leather Goods · Two Capsules"],["Client","IRTH · House of Titan"],["Collections","Toybox Treasures · Woven"],["Season","A/W 25"]]}
         ]}
       ] },
-    beyon:{ idx:"", sub:"Product Management & UI/UX · AI Vibe Coded", title:"Beyon Shopping App",      theme:"beyon",
+    beyon:{ idx:"07 / 13", sub:"Product Management & UI/UX · AI Vibe Coded", title:"Beyon LGD shopping website",
+      theme:"beyon",
       tags:["Product Strategy","UI/UX Design","Lab-Grown Diamonds"],
+      role:"Product management and UI/UX design for the Beyon website prototype, covering product discovery, product details and customisation, account access, bag and checkout. This design will go live on beyon.co.in for users for Christmas 2026.",
       intro:[
-        "Product strategy and UI/UX for Beyon — India's leading lab-grown diamond brand.",
-        "A jewellery shopping app with 9M monthly users, shaped by analytics, constraints and consumer empathy."
+        "A next-generation e-commerce platform designed to translate BEYON's ethos into an unapologetically bold, limit-defying shopping interface. By demystifying lab-grown diamonds with clarity and transparency, the platform empowers women to break free from convention — discovering and customising exquisite conscious luxury seamlessly on their own terms.",
+        "The responsive website prototype was vibe-coded in VS Code with help from the Claude Opus LLM."
       ],
-      bands:[
-        { bg:"white", blocks:[
-          {sec:{label:"Product & UI/UX", h:"Shaping a digital identity", p:"Led end-to-end e-commerce product strategy for Beyon — a lab-grown diamond jewellery shopping app — and UI/UX design for India's leading lab-grown diamond brand, with 9M MAU on app & website. Delivered 20+ digital modules across branding, personalization, and omnichannel flows — synthesizing site analytics, engineering constraints, and consumer empathy to shape the brand's digital identity."}},
-          {video:"beyon-walk", cap:"Beyon app — a walkthrough", w:"34%"}
-        ]},
-        { bg:"glass", blocks:[
-          {sec:{label:"Browse & Discover", h:"All jewellery, explored", p:"Category-first browsing, plus search by category and by diamond cut — tuned to how people actually shop for jewellery."}},
-          {row:[{n:"beyon-categories",cap:"Categories"},{n:"beyon-search",cap:"Search by category & cut"}]}
-        ]},
-        { bg:"white", blocks:[
-          {sec:{label:"Product & Personalization", h:"From detail to bag", p:"Rich product detail with transparent price break-ups, and a personalized bag with delivery, promos and rewards — from Mood Swing to Marquise."}},
-          {row:[{n:"beyon-product",cap:"Product detail"},{n:"beyon-bag",cap:"My Bag & checkout"}]}
-        ]},
-        { bg:"glass", blocks:[
-          {sec:{label:"Omnichannel & Support", h:"Seamless, end to end", p:"20+ modules across branding, personalization and omnichannel flows — including help, delivery and post-purchase support."}},
-          {img:"beyon-faq", cap:"Help & FAQ", w:"34%"},
-          {meta:[["Role","Product Strategy · UI/UX Design"],["Client","Beyon · House of Titan"],["Scale","9M MAU · 20+ modules"],["Scope","Branding · Personalization · Omnichannel"]]}
-        ]}
-      ] },
+      deck:
+        '<section class="beyon-vision">'+
+          '<span class="beyon-kicker">Brand Vision &amp; Design Ethos</span>'+
+          '<p class="beyon-vision-quote">&ldquo;BEYON was born from desire — and the freedom to act on it. Jewellery should feel personal, intuitive, and alive. Not saved for someday. Not worn for approval. But something that just feels right.&rdquo;</p>'+
+          '<div class="beyon-vision-pillars">'+
+            '<div class="beyon-pillar"><strong>Beyond Bold · Beyond Limits</strong><p>A high-contrast visual design that steps away from conventional muted bridal tropes, celebrating unapologetic modern self-expression.</p></div>'+
+            '<div class="beyon-pillar"><strong>Empower &amp; Break Free</strong><p>Lab-grown diamonds democratise fine jewellery, giving women the autonomy to own exceptional carats, clarity, and craftsmanship without compromise.</p></div>'+
+            '<div class="beyon-pillar"><strong>Seamless Discovery &amp; Education</strong><p>Intuitive guides, 4C clarity filters, and transparent pricing turn diamond education into an effortless, empowering part of the browsing journey.</p></div>'+
+          '</div>'+
+        '</section>'+
+        '<nav class="beyon-index" aria-label="Case study chapters">'+
+          beyonJump("login","01","Login")+beyonJump("menu","02","Menu")+beyonJump("pdp","03","PDP")+
+          beyonJump("plp","04","PLP")+beyonJump("checkout","05","Cart to checkout")+
+        '</nav>'+
+        beyonChapter("login","","01 / Login","Keep access in context","The desktop overlay and mobile sheet keep account access in the shopping context. When verification fails or an account already exists, the next action stays in the same flow.")+
+          '<div class="beyon-stage beyon-stage--login">'+
+            beyonShot("desktop-login","Desktop sign-in overlay",2898,1370)+
+            '<div class="beyon-phone">'+beyonShot("sign-in","Mobile sign-in sheet",646,1396)+'</div>'+
+          '</div>'+
+          '<h4 class="beyon-state-label">Account states</h4><div class="beyon-strip">'+
+            beyonShot("verification","One-time-code error",654,1398)+
+            beyonShot("create-account","Create account",652,1384)+
+            beyonShot("existing-account","Existing account recovery",658,1388)+
+          '</div></section>'+
+        beyonChapter("menu"," beyon-chapter--gold","02 / Menu","Make the catalogue navigable","On desktop, the mega menu exposes category groups side by side. On mobile, the drawer puts account shortcuts and jewellery categories in one scrollable list.")+
+          '<div class="beyon-stage beyon-stage--menu">'+
+            '<div class="beyon-phone">'+beyonShot("mobile-menu","Mobile account and categories",646,1478)+'</div>'+
+            '<div class="beyon-stack">'+beyonShot("desktop-menu","Desktop category mega menu",2934,1662)+
+              '<p class="beyon-insight"><strong>Design decision</strong>Keep account actions distinct from categories so the same menu can support both returning shoppers and first-time browsing.</p>'+
+            '</div>'+
+          '</div></section>'+
+        beyonChapter("pdp","","03 / Product detail page","Put buying decisions beside the imagery","The product page brings together photography, price breakdown, customisation and delivery checks. The details shoppers need are close to Add to Bag.")+
+          '<div class="beyon-stage beyon-stage--product">'+
+            '<div class="beyon-phone">'+beyonShot("product","Mobile product detail page",658,1472)+'</div>'+
+            '<div class="beyon-stack">'+
+              beyonVideo("product","Walkthrough: gallery, product details and size guide")+
+              '<p class="beyon-insight"><strong>Design decision</strong>Give shoppers a size guide and customisation options before asking them to commit to a purchase.</p>'+
+            '</div>'+
+          '</div></section>'+
+        beyonChapter("plp"," beyon-chapter--warm","04 / Product listing page","Help shoppers narrow the selection","Desktop gives filters and the catalogue room to sit side by side. Mobile keeps the grid visible until a shopper opens filters or size selection.")+
+          beyonShot("catalogue","Desktop catalogue and filters",2900,1670)+
+          '<h4 class="beyon-state-label">Mobile browsing states</h4><div class="beyon-strip beyon-strip--four">'+
+            beyonShot("listing","Browse the catalogue",656,1468)+
+            beyonShot("filters","Refine with filters",654,1480)+
+            beyonShot("listing-size","Select a size",656,1476)+
+            beyonShot("empty-listing","Reset filters from no results",654,1472)+
+          '</div></section>'+
+        beyonChapter("checkout","","05 / Cart to checkout","Make the order easy to review","The bag shows offers and availability. Checkout separates delivery information, price details and payment, with clear actions when something needs attention.")+
+          '<ol class="beyon-checkout-path" aria-label="Checkout screens"><li>01 / Bag</li><li>02 / Delivery</li><li>03 / Review</li><li>04 / Payment</li></ol>'+
+          '<div class="beyon-strip beyon-strip--four">'+
+            beyonShot("bag","Shopping bag and order summary",684,1490)+
+            beyonShot("checkout-address","Delivery address and verification",684,1492)+
+            beyonShot("order-summary","Order items and price breakdown",684,1492)+
+            beyonShot("payment","Payment method and secured checkout",684,1478)+
+          '</div>'+
+          '<div class="beyon-stage beyon-stage--checkout">'+
+            '<div class="beyon-stack"><h4 class="beyon-state-label">Recovery states</h4><div class="beyon-strip beyon-strip--pair">'+
+              beyonShot("stock","Out-of-stock items",682,1490)+
+              beyonShot("no-address","No saved address",678,1484)+
+            '</div></div>'+
+            '<div class="beyon-stack">'+beyonVideo("checkout","Walkthrough: bag, offers and the transition to checkout")+
+              '<p class="beyon-insight"><strong>Design decision</strong>Make it clear what needs fixing before payment, whether that means removing an unavailable item or adding a delivery address.</p>'+
+            '</div>'+
+          '</div></section>'+
+        '<section class="beyon-section"><header class="beyon-head"><span class="beyon-kicker">Visual system</span><h3>The design language behind the screens</h3></header>'+
+          '<div class="beyon-design">'+
+            '<div class="beyon-panel"><h4>Design moodboard</h4><div class="beyon-mood">'+
+              '<img src="assets/img/beyon-web-mood-portrait.webp" width="520" height="520" alt="Warm-toned campaign portrait from the Beyon product page" loading="lazy">'+
+              '<img src="assets/img/beyon-web-mood-detail.webp" width="520" height="520" alt="Diamond ring detail on a warm ivory background" loading="lazy">'+
+            '</div><p>Warm portraits give the jewellery a sense of scale; close-up product photography puts the cut and setting in focus.</p></div>'+
+            '<div class="beyon-panel beyon-type"><h4>Typography</h4><h5>Product details</h5><p><strong>Didact Gothic</strong> is used for headings and uppercase labels. <strong>Geom</strong> is the default typeface for body copy and interface text.</p><span class="beyon-ui-sample">ADD TO BAG</span></div>'+
+          '</div>'+
+          '<div class="beyon-panel"><h4>Colour palette</h4><p>The red gradient comes from the Add to Bag button. The product page pairs it with a light grey canvas, charcoal text and warm gold accents.</p>'+
+            '<ul class="beyon-swatches">'+
+              '<li style="background:var(--by-red);color:#fff"><strong>Crimson</strong>#D30B39</li>'+
+              '<li style="background:var(--by-deep-red);color:#fff"><strong>Deep red</strong>#A00828</li>'+
+              '<li style="background:var(--by-surface)"><strong>Light grey</strong>#F7F7F7</li>'+
+              '<li style="background:var(--by-ink);color:#fff"><strong>Charcoal</strong>#3C3C3C</li>'+
+              '<li style="background:var(--by-gold)"><strong>Gold</strong>#C5A575</li>'+
+            '</ul></div></section>'
+    },
     greentan:{ idx:"", sub:"IRTH · House of Titan · AW 25 · Q2 Launch", title:"Green–Tan Edit", theme:"greentan",
       tags:["Leather Goods","Product Design","Retail Rollout"],
       intro:[
@@ -2700,9 +2823,25 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
         ]}
       ] }
   };
-  var ORDER = ["comeback","istiaara","bags-bts","launch","valentine","meadows","cocktail","beyon","tucked","streak","greentan","serve","vanguard"];
+  var ORDER = ["comeback","istiaara","bags-bts","launch","valentine","meadows","beyon","cocktail","tucked","streak","greentan","serve","vanguard"];
 
   /* ---------- Case study ---------- */
+  function beyonJump(id, number, label){
+    return '<button type="button" data-beyon-jump="beyon-'+id+'"><span aria-hidden="true">'+number+'</span>'+label+'</button>';
+  }
+  function beyonChapter(id, modifier, label, title, description){
+    return '<section class="beyon-chapter'+modifier+'" id="beyon-'+id+'" aria-labelledby="beyon-'+id+'-title">'+
+      '<header class="beyon-chapter-head"><div><span class="beyon-kicker">'+label+'</span>'+
+      '<h3 id="beyon-'+id+'-title" tabindex="-1">'+title+'</h3></div><p>'+description+'</p></header>';
+  }
+  function beyonShot(name, caption, width, height){
+    return '<figure><img src="assets/img/beyon-web-'+name+'.webp" width="'+width+'" height="'+height+'" alt="'+caption+'" loading="lazy"><figcaption>'+caption+'</figcaption></figure>';
+  }
+  function beyonVideo(name, caption){
+    return '<figure><video src="assets/video/beyon-web-'+name+'.mp4" width="1600" height="908" muted loop playsinline'+
+      (reduce ? "" : " autoplay")+' preload="none" poster="assets/img/beyon-web-'+name+'-poster.webp" aria-label="'+caption+'"></video><figcaption>'+caption+'</figcaption></figure>';
+  }
+
   var caseEl = document.getElementById("case");
   var csPreHero=document.getElementById("csPreHero"),
       csSub=document.getElementById("csSub"),
@@ -2823,9 +2962,10 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
     csSub.textContent = d.sub;
     csTitle.textContent = d.title;
     csTags.innerHTML = d.tags.map(function(t){return "<span>"+t+"</span>";}).join("");
-    csIntro.innerHTML = "<div><p>"+d.intro[0]+"</p></div><div><p>"+d.intro[1]+"</p></div>";
+    csIntro.innerHTML = "<div><p>"+d.intro[0]+"</p></div><div><p>"+d.intro[1]+"</p></div>"+
+      (d.role ? '<p class="case-role"><strong>Role:</strong> '+d.role+'</p>' : "");
     if(d.deck){
-      csGallery.className = key==="istiaara" ? "ist-deck" : key==="bags-bts" ? "bts-deck" : "cbc-deck";
+      csGallery.className = key==="istiaara" ? "ist-deck" : key==="bags-bts" ? "bts-deck" : key==="beyon" ? "beyon-deck" : "cbc-deck";
       csGallery.innerHTML = d.deck;
     } else if(d.collage){
       csGallery.className = "meadows-collage";
@@ -2873,6 +3013,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
     csNext.innerHTML = DATA[nk].title + " <span>→</span>";
     // ensure case videos autoplay reliably
     setTimeout(function(){
+      if(key==="beyon" && (reduce || currentKey!==key)) return;
       csGallery.querySelectorAll("video").forEach(function(v){
         if(v.classList.contains("has-sound")) return;
         v.muted = true;
@@ -2889,6 +3030,7 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
     caseEl.scrollTop = 0;
   }
   function closeCase(){
+    if(currentKey==="beyon") csGallery.querySelectorAll("video").forEach(function(v){v.pause();});
     caseEl.classList.remove("open");
     caseEl.setAttribute("aria-hidden","true");
     document.body.style.position="";
@@ -2899,6 +3041,13 @@ body.menu-open .overlay-foot{opacity:1;transition:opacity .6s ease .52s}
   }
   document.querySelectorAll(".card[data-project]").forEach(function(card){
     card.addEventListener("click",function(){ openCase(card.getAttribute("data-project")); });
+  });
+  csGallery.addEventListener("click",function(e){
+    var button=e.target.closest("[data-beyon-jump]");
+    if(currentKey!=="beyon" || !button) return;
+    var chapter=document.getElementById(button.getAttribute("data-beyon-jump"));
+    chapter.scrollIntoView({block:"start",behavior:reduce ? "instant" : "smooth"});
+    chapter.querySelector("h3").focus({preventScroll:true});
   });
 
   /* Desktop-only: interchange Meadows and Streak tile positions */
